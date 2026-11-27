@@ -150,12 +150,14 @@ function renderSF() {
     .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
 
   if (upcoming.length === 0) {
+    renderDateNav([]);
     body.innerHTML = `<p class="empty">No upcoming events${filters.sf === 'all' ? '' : ' with this tag'}. Check the anytime list below.</p>`;
   } else {
     const byDate = {};
     upcoming.forEach(e => { (byDate[e.date] = byDate[e.date] || []).push(e); });
+    renderDateNav(Object.keys(byDate));
     body.innerHTML = Object.entries(byDate).map(([date, evs], i) => `
-      <div class="event-group${i ? ' event-group--sep' : ''}">
+      <div class="event-group${i ? ' event-group--sep' : ''}" id="day-${date}">
         <h3>${formatDate(date)}</h3>
         <div class="card-grid">
           ${evs.map(e => `
@@ -184,6 +186,70 @@ function renderSF() {
       <div class="item-desc">${s.description}</div>
       <div class="item-tags">${tagChips(s.tags)}</div>
     </a>`).join('') : `<p class="empty">Nothing here with this tag.</p>`;
+}
+
+// ── Date jump bar ──────────────────────────────────
+// One chip per day that has events (respecting the tag filter), plus Anytime.
+function renderDateNav(dates) {
+  const nav = document.getElementById('sf-dates');
+  const today = new Date();
+  today.setHours(0, 0, 0, 0);
+  let lastMonth = '';
+  const chips = dates.map(date => {
+    const d = parseDate(date);
+    const month = d.toLocaleDateString('en-US', { month: 'short' });
+    const showMonth = month !== lastMonth;
+    lastMonth = month;
+    const isToday = d.toDateString() === today.toDateString();
+    const dow = isToday ? 'Today' : d.toLocaleDateString('en-US', { weekday: 'short' });
+    return `<a class="date-chip" href="#day-${date}" data-target="day-${date}"
+      aria-label="${formatDate(date)}">
+      <span class="date-chip-dow">${dow}</span>
+      <span class="date-chip-day">${showMonth ? month + ' ' : ''}${d.getDate()}</span>
+    </a>`;
+  });
+  chips.push(`<a class="date-chip date-chip--anytime" href="#anytime" data-target="anytime">
+    <span class="date-chip-dow">&nbsp;</span><span class="date-chip-day">Anytime</span></a>`);
+  nav.innerHTML = chips.join('');
+  updateActiveDate();
+}
+
+// Keep the sticky offsets in step with the (variable-height) header and date bar
+function syncStickyOffsets() {
+  const header = document.querySelector('.site-header');
+  const nav = document.getElementById('sf-dates');
+  const h = header.offsetHeight;
+  document.documentElement.style.setProperty('--header-h', `${h}px`);
+  document.documentElement.style.scrollPaddingTop = `${h + nav.offsetHeight + 8}px`;
+}
+
+// Highlight the chip for the day currently at the top of the list
+function updateActiveDate() {
+  const nav = document.getElementById('sf-dates');
+  const chips = [...nav.querySelectorAll('.date-chip')];
+  if (!chips.length) return;
+  const line = nav.getBoundingClientRect().bottom + 16;
+  let active = chips[0];
+  for (const chip of chips) {
+    const el = document.getElementById(chip.dataset.target);
+    if (el && el.getBoundingClientRect().top <= line) active = chip;
+  }
+  if (active.classList.contains('active')) return;
+  chips.forEach(c => c.classList.toggle('active', c === active));
+  // Bring the active chip into view inside the strip without moving the page
+  const left = active.offsetLeft - nav.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
+  nav.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+}
+
+function setupDateNav() {
+  syncStickyOffsets();
+  window.addEventListener('resize', syncStickyOffsets);
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => { updateActiveDate(); ticking = false; });
+  }, { passive: true });
 }
 
 // ── Filters ────────────────────────────────────────
@@ -218,6 +284,7 @@ async function init() {
   setupFilters();
   await loadEvents();
   renderSF();
+  setupDateNav();
 }
 
 document.addEventListener('DOMContentLoaded', init);

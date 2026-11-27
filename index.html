@@ -8,7 +8,7 @@
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css">
   <!-- Bump ?v= when css/js change so browsers don't keep a stale cached copy -->
-  <link rel="stylesheet" href="css/style.css?v=2026-11-27">
+  <link rel="stylesheet" href="css/style.css?v=2026-11-27b">
   <script>
     // Apply the saved theme before first paint to avoid a flash of night mode
     try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
@@ -38,13 +38,14 @@
         <button class="sfilt-btn" data-filter="play">Play</button>
         <button class="sfilt-btn" data-filter="awe">Awe</button>
       </nav>
+      <nav class="date-nav" id="sf-dates" aria-label="Jump to a date"></nav>
       <div id="sf-body"></div>
-      <h3 class="sub-label sub-label--sep">Anytime</h3>
+      <h3 class="sub-label sub-label--sep" id="anytime">Anytime</h3>
       <div id="sf-standing" class="card-grid"></div>
     </section>
 
   </main>
 
-  <script src="js/app.js?v=2026-11-27"></script>
+  <script src="js/app.js?v=2026-11-27b"></script>
 </body>
 </html>
