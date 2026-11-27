@@ -128,7 +128,7 @@ function calendarLinks(e) {
 function costTag(e) {
   if (e.cost == null) return `<span class="tag paid">Paid</span>`; // price not listed
   if (e.cost === 0) return `<span class="tag free">Free</span>`;
-  if (e.cost <= 20) return `<span class="tag cheap">$${e.cost}</span>`;
+  if (e.cost <= 25) return `<span class="tag cheap">$${e.cost}</span>`;
   return `<span class="tag paid">$${e.cost}</span>`;
 }
 
