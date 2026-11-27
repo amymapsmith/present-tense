@@ -1,11 +1,22 @@
 // ── Config ─────────────────────────────────────────
 const TAG_LABELS = {
-  serve:   '<i class="iconoir-hand-card"></i> Serve',
-  play:    '<i class="iconoir-music-double-note"></i> Play',
-  awe:     '<i class="iconoir-sparks"></i> Awe',
+  serve:   '<i class="ph ph-hand-heart"></i> Serve',
+  make:    '<i class="ph ph-palette"></i> Make',
+  meet:    '<i class="ph ph-users-three"></i> Meet',
+  dance:   '<i class="ph ph-disco-ball"></i> Dance',
+  music:   '<i class="ph ph-music-notes"></i> Music',
+  comedy:  '<i class="ph ph-microphone-stage"></i> Comedy',
+  theatre: '<i class="ph ph-mask-happy"></i> Theatre',
+  film:    '<i class="ph ph-film-slate"></i> Film',
+  awe:     '<i class="ph ph-sparkle"></i> Awe',
 };
 
 const filters = { sf: 'all' };
+
+// Price slider stops; the last one means "no upper limit" (and includes unlisted prices)
+const PRICE_STEPS = [0, 5, 10, 15, 20, 25, 30, 40, 50, 60, 75, 100, 125, 150, 200, Infinity];
+const price = { min: 0, max: PRICE_STEPS.length - 1 };
+let searchTerms = [];
 let _events = { events: [], standing: [] };
 
 // ── Date utils ─────────────────────────────────────
@@ -38,10 +49,10 @@ function setupThemeToggle() {
   const btn = document.getElementById('theme-toggle');
   const render = () => {
     const isDay = document.documentElement.dataset.theme === 'light';
-    btn.innerHTML = isDay
-      ? '<i class="iconoir-half-moon"></i> Night mode'
-      : '<i class="iconoir-sun-light"></i> Day mode';
-    btn.setAttribute('aria-pressed', String(isDay));
+    const label = isDay ? 'Switch to night mode' : 'Switch to day mode';
+    btn.innerHTML = isDay ? '<i class="ph ph-moon-stars"></i>' : '<i class="ph ph-sun"></i>';
+    btn.setAttribute('aria-label', label);
+    btn.title = label;
   };
   btn.addEventListener('click', () => {
     const isDay = document.documentElement.dataset.theme === 'light';
@@ -90,22 +101,32 @@ function calendarLinks(e) {
   const details = `${e.description}\n\n${e.url}`;
   const q = encodeURIComponent;
 
+  // No listed start time: add it as an all-day event instead of guessing
+  const allDay = !e.time;
+  const day = e.date.replace(/-/g, '');
+  const next = new Date(Date.UTC(...e.date.split('-').map((n, i) => Number(n) - (i === 1 ? 1 : 0))) + 86400000)
+    .toISOString().slice(0, 10).replace(/-/g, '');
+
   const google = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
-    + `&text=${q(e.title)}&dates=${icsStamp(start)}/${icsStamp(end)}`
+    + `&text=${q(e.title)}&dates=${allDay ? `${day}/${next}` : `${icsStamp(start)}/${icsStamp(end)}`}`
     + `&details=${q(details)}&location=${q(location)}`;
 
-  const outlookParams = `subject=${q(e.title)}&startdt=${q(start.toISOString())}&enddt=${q(end.toISOString())}`
+  const outlookParams = `subject=${q(e.title)}`
+    + (allDay ? `&startdt=${e.date}&allday=true` : `&startdt=${q(start.toISOString())}&enddt=${q(end.toISOString())}`)
     + `&body=${q(details)}&location=${q(location)}&path=%2Fcalendar%2Faction%2Fcompose&rru=addevent`;
   const outlook = `https://outlook.live.com/calendar/0/action/compose?${outlookParams}`;
   const office = `https://outlook.office.com/calendar/0/action/compose?${outlookParams}`;
 
   const yahoo = `https://calendar.yahoo.com/?v=60&title=${q(e.title)}`
-    + `&st=${icsStamp(start)}&et=${icsStamp(end)}&desc=${q(details)}&in_loc=${q(location)}`;
+    + (allDay ? `&st=${day}&dur=allday` : `&st=${icsStamp(start)}&et=${icsStamp(end)}`)
+    + `&desc=${q(details)}&in_loc=${q(location)}`;
 
   const ics = [
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//present tense//SF events//EN', 'BEGIN:VEVENT',
     `UID:${e.date}-${e.title.replace(/\W+/g, '-').toLowerCase()}@present-tense`,
-    `DTSTAMP:${icsStamp(new Date())}`, `DTSTART:${icsStamp(start)}`, `DTEND:${icsStamp(end)}`,
+    `DTSTAMP:${icsStamp(new Date())}`,
+    ...(allDay ? [`DTSTART;VALUE=DATE:${day}`, `DTEND;VALUE=DATE:${next}`]
+               : [`DTSTART:${icsStamp(start)}`, `DTEND:${icsStamp(end)}`]),
     `SUMMARY:${icsEscape(e.title)}`, `DESCRIPTION:${icsEscape(details)}`,
     `LOCATION:${icsEscape(location)}`, `URL:${e.url}`,
     'END:VEVENT', 'END:VCALENDAR',
@@ -115,7 +136,7 @@ function calendarLinks(e) {
 
   return `
     <div class="item-cal">
-      <i class="iconoir-calendar-plus"></i> Add to
+      <i class="ph ph-calendar-plus"></i> Add to
       <a href="${google}" target="_blank" rel="noopener">Google</a>
       <a href="${icsHref}" download="${icsName}">Apple (.ics)</a>
       <a href="${outlook}" target="_blank" rel="noopener">Outlook</a>
@@ -140,18 +161,39 @@ function matchesTag(item) {
   return filters.sf === 'all' || (item.tags || []).includes(filters.sf);
 }
 
+function matchesPrice(e) {
+  const lo = PRICE_STEPS[price.min], hi = PRICE_STEPS[price.max];
+  if (e.cost == null) return hi === Infinity && lo === 0; // price not listed: only when unfiltered
+  return e.cost >= lo && e.cost <= hi;
+}
+
+// Every word typed must appear somewhere in the event's text
+function matchesSearch(item) {
+  if (!searchTerms.length) return true;
+  const hay = [item.title, item.venue, item.neighborhood, item.description, item.cost_notes, item.when,
+    ...(item.tags || []).map(t => (TAG_LABELS[t] || t).replace(/<[^>]+>/g, ''))]
+    .join(' ').toLowerCase();
+  return searchTerms.every(t => hay.includes(t));
+}
+
+function priceText(i) {
+  const v = PRICE_STEPS[i];
+  return v === 0 ? 'Free' : v === Infinity ? `$${PRICE_STEPS[i - 1]}+` : `$${v}`;
+}
+
 function renderSF() {
   const body = document.getElementById('sf-body');
   const standing = document.getElementById('sf-standing');
-  document.getElementById('sf-updated').textContent = _events.updated ? `updated ${_events.updated}` : '';
+  document.getElementById('sf-updated').textContent = _events.updated
+    ? `updated ${parseDate(_events.updated).toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}` : '';
 
   const upcoming = (_events.events || [])
-    .filter(e => isFutureOrToday(e.date) && matchesTag(e))
-    .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+    .filter(e => isFutureOrToday(e.date) && matchesTag(e) && matchesPrice(e) && matchesSearch(e))
+    .sort((a, b) => (a.date + (a.time || '99:99')).localeCompare(b.date + (b.time || '99:99')));
 
   if (upcoming.length === 0) {
     renderDateNav([]);
-    body.innerHTML = `<p class="empty">No upcoming events${filters.sf === 'all' ? '' : ' with this tag'}. Check the anytime list below.</p>`;
+    body.innerHTML = `<p class="empty">No upcoming events match. Try different words, another category, or a wider price range.</p>`;
   } else {
     const byDate = {};
     upcoming.forEach(e => { (byDate[e.date] = byDate[e.date] || []).push(e); });
@@ -176,7 +218,7 @@ function renderSF() {
     `).join('');
   }
 
-  const anytime = (_events.standing || []).filter(matchesTag);
+  const anytime = (_events.standing || []).filter(s => matchesTag(s) && matchesSearch(s));
   standing.innerHTML = anytime.length ? anytime.map(s => `
     <a class="item-card" href="${s.url}" target="_blank" rel="noopener">
       <div class="item-card-header">
@@ -217,10 +259,10 @@ function renderDateNav(dates) {
 // Keep the sticky offsets in step with the (variable-height) header and date bar
 function syncStickyOffsets() {
   const header = document.querySelector('.site-header');
-  const nav = document.getElementById('sf-dates');
+  const bar = document.querySelector('.sf-toolbar');
   const h = header.offsetHeight;
   document.documentElement.style.setProperty('--header-h', `${h}px`);
-  document.documentElement.style.scrollPaddingTop = `${h + nav.offsetHeight + 8}px`;
+  document.documentElement.style.scrollPaddingTop = `${h + bar.offsetHeight + 8}px`;
 }
 
 // Highlight the chip for the day currently at the top of the list
@@ -252,19 +294,118 @@ function setupDateNav() {
   }, { passive: true });
 }
 
+// ── Price range ────────────────────────────────────
+function setupPriceFilter() {
+  const minEl = document.getElementById('price-min');
+  const maxEl = document.getElementById('price-max');
+  const fill = document.getElementById('price-fill');
+  const label = document.getElementById('price-label');
+  const toggle = document.getElementById('price-toggle');
+  const panel = document.getElementById('price-panel');
+  const last = PRICE_STEPS.length - 1;
+  [minEl, maxEl].forEach(el => { el.max = last; });
+  minEl.value = price.min;
+  maxEl.value = price.max;
+
+  const paint = () => {
+    fill.style.left = `${(price.min / last) * 100}%`;
+    fill.style.right = `${100 - (price.max / last) * 100}%`;
+    const full = price.min === 0 && price.max === last;
+    label.textContent = full ? 'Any price'
+      : price.min === price.max ? priceText(price.min)
+      : `${priceText(price.min)} – ${priceText(price.max)}`;
+    toggle.classList.toggle('is-set', !full);
+    document.getElementById('price-lo').textContent = priceText(price.min);
+    document.getElementById('price-hi').textContent = priceText(price.max);
+    minEl.setAttribute('aria-valuetext', priceText(price.min));
+    maxEl.setAttribute('aria-valuetext', priceText(price.max));
+    // When both thumbs sit at the top end, keep the min thumb on top so it can still move
+    minEl.style.zIndex = price.min >= last - 1 ? 3 : 2;
+  };
+
+  let pending;
+  const update = (which) => {
+    let lo = Number(minEl.value), hi = Number(maxEl.value);
+    if (lo > hi) { if (which === 'min') hi = lo; else lo = hi; }
+    minEl.value = lo; maxEl.value = hi;
+    price.min = lo; price.max = hi;
+    paint();
+    cancelAnimationFrame(pending);
+    pending = requestAnimationFrame(renderSF);
+  };
+  minEl.addEventListener('input', () => update('min'));
+  maxEl.addEventListener('input', () => update('max'));
+  document.getElementById('price-reset').addEventListener('click', () => {
+    minEl.value = 0; maxEl.value = last; update('max');
+  });
+
+  const open = (on) => {
+    panel.hidden = !on;
+    toggle.setAttribute('aria-expanded', String(on));
+    if (on) minEl.focus();
+  };
+  toggle.addEventListener('click', () => open(panel.hidden));
+  document.addEventListener('click', ev => {
+    if (!panel.hidden && !ev.target.closest('.price-pop')) open(false);
+  });
+  document.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape' && !panel.hidden) { open(false); toggle.focus(); }
+  });
+  paint();
+}
+
+// ── Search ─────────────────────────────────────────
+function setupSearch() {
+  const input = document.getElementById('sf-search');
+  let timer;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => {
+      searchTerms = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      renderSF();
+    }, 120);
+  });
+  input.addEventListener('keydown', ev => {
+    if (ev.key === 'Escape') { input.value = ''; input.dispatchEvent(new Event('input')); input.blur(); }
+  });
+  // "/" jumps to search from anywhere (unless you're already typing)
+  document.addEventListener('keydown', ev => {
+    if (ev.key !== '/' || ev.metaKey || ev.ctrlKey) return;
+    if (ev.target.closest('input, textarea, [contenteditable]')) return;
+    ev.preventDefault();
+    input.focus();
+  });
+}
+
 // ── Filters ────────────────────────────────────────
 function setFilter(section, value) {
   filters[section] = value;
   document.querySelectorAll(`#${section}-filter .sfilt-btn`).forEach(b => {
-    b.classList.toggle('active', b.dataset.filter === value);
+    const on = b.dataset.filter === value;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', String(on));
   });
-  if (section === 'sf') renderSF();
+  if (section === 'sf') {
+    renderSF();
+    // If the list's start is scrolled out of view, bring it back so results start from today
+    const headerH = document.querySelector('.site-header').offsetHeight;
+    const top = document.getElementById('sf-section').getBoundingClientRect().top - headerH;
+    if (top < 0) window.scrollTo({ top: window.scrollY + top, behavior: 'smooth' });
+  }
 }
 
 function setupFilters() {
   ['sf'].forEach(section => {
     document.querySelectorAll(`#${section}-filter .sfilt-btn`).forEach(btn => {
       btn.addEventListener('click', () => setFilter(section, btn.dataset.filter));
+      // Touch screens have no hover, so flash the label briefly after a tap
+      btn.addEventListener('pointerup', ev => {
+        if (ev.pointerType === 'mouse') return;
+        document.querySelectorAll('.sfilt-btn.show-tip').forEach(b => b.classList.remove('show-tip'));
+        btn.classList.add('show-tip');
+        clearTimeout(btn._tipTimer);
+        btn._tipTimer = setTimeout(() => btn.classList.remove('show-tip'), 1400);
+      });
     });
   });
 }
@@ -282,6 +423,8 @@ async function loadEvents() {
 async function init() {
   setupThemeToggle();
   setupFilters();
+  setupPriceFilter();
+  setupSearch();
   await loadEvents();
   renderSF();
   setupDateNav();

@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>present tense</title>
-  <meta name="description" content="Things to do in San Francisco this week to serve, play, and feel some awe.">
+  <title>present tense // san francisco</title>
+  <meta name="description" content="Things to do in San Francisco this week to serve, make, meet, dance, laugh, and feel some awe.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/iconoir-icons/iconoir@main/css/iconoir.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.1/src/regular/style.css">
   <!-- Bump ?v= when css/js change so browsers don't keep a stale cached copy -->
-  <link rel="stylesheet" href="css/style.css?v=2026-11-27b">
+  <link rel="stylesheet" href="css/style.css?v=2026-11-27o">
   <script>
     // Apply the saved theme before first paint to avoid a flash of night mode
     try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch (e) {}
@@ -18,34 +18,66 @@
 
   <header class="site-header">
     <div class="header-left">
-      <h1><a href="./">present tense</a></h1>
+      <h1><a href="./">present tense <span class="title-sep">//</span> san francisco</a></h1>
+      <span id="sf-updated" class="updated-label"></span>
     </div>
     <div class="header-right">
+      <div class="search" role="search">
+        <i class="ph ph-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" id="sf-search" placeholder="Search events" aria-label="Search events" autocomplete="off" spellcheck="false">
+        <kbd class="search-hint" aria-hidden="true">/</kbd>
+      </div>
+      <div class="price-pop">
+        <button class="pill" id="price-toggle" type="button" aria-expanded="false" aria-controls="price-panel">
+          <i class="ph ph-ticket" aria-hidden="true"></i>
+          <span id="price-label">Any price</span>
+          <i class="ph ph-caret-down pill-caret" aria-hidden="true"></i>
+        </button>
+        <div class="popover" id="price-panel" role="group" aria-label="Price range" hidden>
+          <div class="popover-head">
+            <span>Price</span>
+            <button class="link-btn" id="price-reset" type="button">Reset</button>
+          </div>
+          <div class="range">
+            <div class="range-track"><div class="range-fill" id="price-fill"></div></div>
+            <input type="range" id="price-min" min="0" value="0" step="1" aria-label="Minimum price">
+            <input type="range" id="price-max" min="0" value="0" step="1" aria-label="Maximum price">
+          </div>
+          <div class="range-ends"><span id="price-lo">Free</span><span id="price-hi">$200+</span></div>
+          <p class="popover-note">Events without a listed price only show at the full range.</p>
+        </div>
+      </div>
       <button id="theme-toggle" class="theme-toggle" type="button"></button>
     </div>
   </header>
 
   <main>
 
-    <section id="sf-section" class="card">
-      <div class="section-header">
-        <h2><i class="iconoir-map-pin"></i> This week in SF</h2>
-        <span id="sf-updated" class="updated-label"></span>
-      </div>
-      <nav class="section-filter" id="sf-filter">
-        <button class="sfilt-btn active" data-filter="all">All</button>
-        <button class="sfilt-btn" data-filter="serve">Serve</button>
-        <button class="sfilt-btn" data-filter="play">Play</button>
-        <button class="sfilt-btn" data-filter="awe">Awe</button>
+    <section id="sf-section" class="card sf-layout">
+      <nav class="cat-rail" id="sf-filter" aria-label="Categories">
+        <button class="sfilt-btn active" type="button" data-filter="all" data-label="All" aria-label="All" aria-pressed="true"><i class="ph ph-squares-four"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="serve" data-label="Serve" aria-label="Serve" aria-pressed="false"><i class="ph ph-hand-heart"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="make" data-label="Make" aria-label="Make" aria-pressed="false"><i class="ph ph-palette"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="meet" data-label="Meet" aria-label="Meet" aria-pressed="false"><i class="ph ph-users-three"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="dance" data-label="Dance" aria-label="Dance" aria-pressed="false"><i class="ph ph-disco-ball"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="music" data-label="Music" aria-label="Music" aria-pressed="false"><i class="ph ph-music-notes"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="comedy" data-label="Comedy" aria-label="Comedy" aria-pressed="false"><i class="ph ph-microphone-stage"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="theatre" data-label="Theatre" aria-label="Theatre" aria-pressed="false"><i class="ph ph-mask-happy"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="film" data-label="Film" aria-label="Film" aria-pressed="false"><i class="ph ph-film-slate"></i></button>
+        <button class="sfilt-btn" type="button" data-filter="awe" data-label="Awe" aria-label="Awe" aria-pressed="false"><i class="ph ph-sparkle"></i></button>
       </nav>
-      <nav class="date-nav" id="sf-dates" aria-label="Jump to a date"></nav>
-      <div id="sf-body"></div>
-      <h3 class="sub-label sub-label--sep" id="anytime">Anytime</h3>
-      <div id="sf-standing" class="card-grid"></div>
+      <div class="sf-content">
+        <div class="sf-toolbar">
+          <nav class="date-nav" id="sf-dates" aria-label="Jump to a date"></nav>
+        </div>
+        <div id="sf-body"></div>
+        <h3 class="sub-label sub-label--sep" id="anytime">Anytime</h3>
+        <div id="sf-standing" class="card-grid"></div>
+      </div>
     </section>
 
   </main>
 
-  <script src="js/app.js?v=2026-11-27b"></script>
+  <script src="js/app.js?v=2026-11-27o"></script>
 </body>
 </html>
