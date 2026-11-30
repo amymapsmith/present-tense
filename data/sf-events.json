@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29",
-  "_note": "Things to do around the city at any price, with a lean toward events that involve strangers, shared effort, or awe: the opposite of the cynic's retreat. Tags: serve (help out, including companionship for older adults), make (crafts, art-making, writing), meet (games, book clubs, swaps, street fairs, markets, lightings, community outings), dance (salsa, bachata, swing, and other social dancing), music (live music at any price), comedy (stand-up and improv), theatre (plays, musicals, opera, drag, ballet), film (screenings and film events), awe (feel small in a good way, including meditation). Sources include Funcheap, KQED, SF Public Library (sfpl.org/events), Humanitix, offbeatSF, SalsaVida, SF Zen Center (sfzc.org/calendar), Grace Cathedral, and organizers. Confirm details with organizers before going.",
+  "updated": "2026-11-30",
+  "_note": "Things to do around the city at any price, with a lean toward events that involve strangers, shared effort, or awe: the opposite of the cynic's retreat. Tags: serve (help out, including companionship for older adults), make (crafts, art-making, writing), meet (games, book clubs, swaps, street fairs, markets, lightings, community outings), dance (salsa, bachata, swing, and other social dancing), music (live music at any price), comedy (stand-up and improv), theatre (plays, musicals, opera, drag, ballet), film (screenings and film events), watch (sports to watch: pro and college home games, watch parties), active (sports and fitness to join: run clubs, group rides, rec leagues), awe (feel small in a good way, including meditation). Sources include Funcheap, KQED, SF Public Library (sfpl.org/events), Humanitix, offbeatSF, SalsaVida, SF Zen Center (sfzc.org/calendar), Grace Cathedral, and organizers. Confirm details with organizers before going.",
   "events": [
     {
       "title": "Monthly morning ragas",
@@ -512,6 +512,20 @@
       "url": "https://www.sfopera.com/operas/the-marriage-of-figaro/"
     },
     {
+      "title": "Fatcake Club FTWNB ride",
+      "date": "2026-11-30",
+      "time": "06:30",
+      "venue": "Conservatory of Flowers, Golden Gate Park",
+      "neighborhood": "Golden Gate Park",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "A 17-mile ride for femme, trans, women, and nonbinary cyclists, ending at Twin Peaks and breakfast at The Mill. Sign the waiver first.",
+      "url": "https://www.fatcake.cc/rides"
+    },
+    {
       "title": "Japanese Tea Garden free hour",
       "date": "2026-11-30",
       "time": "09:00",
@@ -566,6 +580,20 @@
       "cost_notes": "Free",
       "description": "A duo playing classic rock and sixties favorites in the afternoon.",
       "url": "https://offbeatsf.com/event/peter-lindman-14/2026-11-30/"
+    },
+    {
+      "title": "USF women vs. Grand Canyon",
+      "date": "2026-11-30",
+      "time": "16:00",
+      "venue": "War Memorial at the Sobrato Center, 2335 Golden Gate Ave",
+      "neighborhood": "Lone Mountain",
+      "tags": [
+        "watch"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Dons women's basketball on the Hilltop.",
+      "url": "https://usfdons.com/sports/womens-basketball/schedule"
     },
     {
       "title": "Carington Swing",
@@ -876,6 +904,20 @@
       "url": "https://offbeatsf.com/event/mitch-polzak-9-2/2026-11-30/"
     },
     {
+      "title": "Fatcake Club Headlands ride",
+      "date": "2026-12-01",
+      "time": "06:30",
+      "venue": "Golden Gate Bridge Welcome Center (south side)",
+      "neighborhood": "Presidio",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "25 miles over the bridge to the Marin Headlands, then pastries at Arsicault around 8 AM. Full and shorter routes.",
+      "url": "https://www.fatcake.cc/rides"
+    },
+    {
       "title": "Rohatsu sesshin at Sokoji",
       "date": "2026-12-01",
       "time": "07:30",
@@ -888,6 +930,20 @@
       "cost_notes": "Check with temple",
       "description": "The Japantown temple's week of intensive zazen, Dec 1 to 8.",
       "url": "https://www.sokoji.org/eventcalendar/rohatsu-sesshin-"
+    },
+    {
+      "title": "Ornot Tuesday shop ride",
+      "date": "2026-12-01",
+      "time": "08:30",
+      "venue": "Ornot, Clement St at 2nd Ave",
+      "neighborhood": "Inner Richmond",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, rain cancels",
+      "description": "A mixed-terrain city ride (gravel or mountain bike) that returns to the shop around 10 for coffee and donuts.",
+      "url": "https://ornotbike.com/pages/showroom"
     },
     {
       "title": "Inscribe: World AIDS Day chalk memorial",
@@ -967,7 +1023,8 @@
       "venue": "North Beach Library, 850 Columbus Ave",
       "neighborhood": "North Beach",
       "tags": [
-        "meet"
+        "meet",
+        "active"
       ],
       "cost": 0,
       "cost_notes": "Free, library program",
@@ -1085,6 +1142,20 @@
       "cost_notes": "$15",
       "description": "Rotating Bay Area blues players led by Hal Petcher.",
       "url": "https://offbeatsf.com/event/the-west-coast-blues-revue-live-blues/2026-12-01/"
+    },
+    {
+      "title": "Warriors vs. Jazz",
+      "date": "2026-12-01",
+      "time": "19:00",
+      "venue": "Chase Center, 1 Warriors Way",
+      "neighborhood": "Mission Bay",
+      "tags": [
+        "watch"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Golden State hosts Utah at Chase Center.",
+      "url": "https://www.chasecenter.com/events/"
     },
     {
       "title": "Frankie Marcos",
@@ -1451,6 +1522,20 @@
       "url": "https://sf.funcheap.com/drink-draw-art-event-raffle-the-knockout-148/"
     },
     {
+      "title": "Intro to personal safety & self-defense",
+      "date": "2026-12-02",
+      "time": "18:30",
+      "venue": "Secret SF location (sent with RSVP)",
+      "neighborhood": "",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP",
+      "description": "A beginner self-defense class.",
+      "url": "https://sf.funcheap.com/intro-to-personal-safety-self-defense-class-sf-103/"
+    },
+    {
       "title": "SF State rooftop stargazing",
       "date": "2026-12-02",
       "time": "18:30",
@@ -1505,6 +1590,20 @@
       "cost_notes": "Sold out",
       "description": "The alt-pop band with Nessa Barrett and Noise Dept.",
       "url": "https://billgrahamcivic.com/events/the-neighbourhood-261202"
+    },
+    {
+      "title": "USF men vs. UNLV",
+      "date": "2026-12-02",
+      "time": "19:00",
+      "venue": "War Memorial at the Sobrato Center, 2335 Golden Gate Ave",
+      "neighborhood": "Lone Mountain",
+      "tags": [
+        "watch"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Dons men's basketball during a four-game homestand.",
+      "url": "https://usfdons.com/sports/mens-basketball/schedule"
     },
     {
       "title": "Cameron Winter at Carnegie Hall (35mm)",
@@ -1762,6 +1861,20 @@
       "url": "https://us.atgtickets.com/events/carpenters-songbook/orpheum-theatre/"
     },
     {
+      "title": "Fatcake Club First Thursdays: Donut Alley",
+      "date": "2026-12-03",
+      "time": "06:30",
+      "venue": "Golden Gate Bridge, north vista point",
+      "neighborhood": "Presidio",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "30 miles through Marin to Donut Alley, with three route options. Check Strava for the ride call.",
+      "url": "https://www.fatcake.cc/rides"
+    },
+    {
       "title": "Museum of Craft and Design free day",
       "date": "2026-12-03",
       "time": "12:00",
@@ -1900,6 +2013,20 @@
       "cost_notes": "Free, weather permitting",
       "description": "Look through a big telescope with strangers and an astronomer.",
       "url": "https://sf.funcheap.com/sf-states-free-public-rooftop-stargazing-nights-w-huge-telescope-final-week-of-2026-2/"
+    },
+    {
+      "title": "Adult flight night at House of Air",
+      "date": "2026-12-03",
+      "time": "19:00",
+      "venue": "House of Air, 926 Mason St, Presidio",
+      "neighborhood": "Presidio",
+      "tags": [
+        "active"
+      ],
+      "cost": 20,
+      "cost_notes": "$20/hour, grip socks required, 18+",
+      "description": "Trampolines and dodgeball for grown-ups.",
+      "url": "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-67/"
     },
     {
       "title": "Bachata Thursdays at Cigar Bar",
@@ -2311,6 +2438,20 @@
       "url": "https://www.ruedaconritmo.com/all-classes"
     },
     {
+      "title": "USF women vs. Boise State",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "venue": "War Memorial at the Sobrato Center, 2335 Golden Gate Ave",
+      "neighborhood": "Lone Mountain",
+      "tags": [
+        "watch"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Dons women's basketball on the Hilltop.",
+      "url": "https://usfdons.com/sports/womens-basketball/schedule"
+    },
+    {
       "title": "Vince Lateano Trio",
       "date": "2026-12-04",
       "time": "18:00",
@@ -2522,6 +2663,21 @@
       "cost_notes": "Free",
       "description": "Early jazz and Gypsy jazz.",
       "url": "https://offbeatsf.com/event/gaucho-jazz/2026-12-04/"
+    },
+    {
+      "title": "SF Bike Party (First Fridays)",
+      "date": "2026-12-04",
+      "time": "20:00",
+      "venue": "Secret SF start (announced day of)",
+      "neighborhood": "",
+      "tags": [
+        "active",
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "A monthly slow, social night ride with music.",
+      "url": "https://sf.funcheap.com/san-francisco-bike-party-first-fridays-161/"
     },
     {
       "title": "The Mina Project",
@@ -3033,6 +3189,20 @@
       "url": "https://sfpl.org/events/2026/12/05/workshop-memoir-writing-jing-li"
     },
     {
+      "title": "USF men vs. South Dakota",
+      "date": "2026-12-05",
+      "time": "16:00",
+      "venue": "War Memorial at the Sobrato Center, 2335 Golden Gate Ave",
+      "neighborhood": "Lone Mountain",
+      "tags": [
+        "watch"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Saturday afternoon Dons basketball.",
+      "url": "https://usfdons.com/sports/mens-basketball/schedule"
+    },
+    {
       "title": "Hipsteria at Belle Cora",
       "date": "2026-12-05",
       "time": "18:00",
@@ -3370,6 +3540,21 @@
       "cost_notes": "Free, lunch for volunteers",
       "description": "Grab a picker, meet your neighbors, and clean up the block. Supplies provided.",
       "url": "https://sf.funcheap.com/lower-nob-hill-weekly-cleanup-w-free-lunch-for-volunteers-sf-10/"
+    },
+    {
+      "title": "49ers at Giants (watch at Kezar Pub)",
+      "date": "2026-12-06",
+      "time": "10:00",
+      "venue": "Kezar Pub, 770 Stanyan St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "watch",
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "No cover; food and drinks for purchase",
+      "description": "A morning kickoff from MetLife, on TV at the city's classic Niners bar by the old Kezar Stadium.",
+      "url": "https://www.49ers.com/schedule/"
     },
     {
       "title": "Asian Art Museum free day",
@@ -3898,6 +4083,20 @@
       "url": "https://bimbos365club.com/tm-event/an-evening-with-squirrel-nut-zippers-christmas-caravan-2026/"
     },
     {
+      "title": "Fatcake Club FTWNB ride (allies welcome)",
+      "date": "2026-12-07",
+      "time": "06:30",
+      "venue": "Conservatory of Flowers, Golden Gate Park",
+      "neighborhood": "Golden Gate Park",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "First Monday of the month: allies ride at the back on the classic 17-mile route. Sign the waiver first.",
+      "url": "https://www.fatcake.cc/rides"
+    },
+    {
       "title": "Excelsior Library community blood drive",
       "date": "2026-12-07",
       "time": "13:00",
@@ -4221,6 +4420,20 @@
       "url": "https://us.atgtickets.com/events/mannheim-steamroller/golden-gate-theatre/"
     },
     {
+      "title": "Fatcake Club Headlands ride",
+      "date": "2026-12-08",
+      "time": "06:30",
+      "venue": "Golden Gate Bridge Welcome Center (south side)",
+      "neighborhood": "Presidio",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "25 miles over the bridge to the Marin Headlands, then pastries at Arsicault around 8 AM. Full and shorter routes.",
+      "url": "https://www.fatcake.cc/rides"
+    },
+    {
       "title": "SF Botanical Garden free day",
       "date": "2026-12-08",
       "time": "07:30",
@@ -4233,6 +4446,20 @@
       "cost_notes": "Free",
       "description": "Free admission on the second Tuesday of the month.",
       "url": "https://sf.funcheap.com/san-francisco-botanical-gardens-free-day-2nd-tuesdays-66/"
+    },
+    {
+      "title": "Ornot Tuesday shop ride",
+      "date": "2026-12-08",
+      "time": "08:30",
+      "venue": "Ornot, Clement St at 2nd Ave",
+      "neighborhood": "Inner Richmond",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, rain cancels",
+      "description": "A mixed-terrain city ride (gravel or mountain bike) that returns to the shop around 10 for coffee and donuts.",
+      "url": "https://ornotbike.com/pages/showroom"
     },
     {
       "title": "Knitting circle",
@@ -4255,7 +4482,8 @@
       "venue": "North Beach Library, 850 Columbus Ave",
       "neighborhood": "North Beach",
       "tags": [
-        "meet"
+        "meet",
+        "active"
       ],
       "cost": 0,
       "cost_notes": "Free, library program",
@@ -4430,6 +4658,20 @@
       "cost_notes": "Free, buy a coffee",
       "description": "Draw comics collaboratively with strangers. No skill required.",
       "url": "https://sf.funcheap.com/cartoonist-conspiracy-of-san-francisco-collaborative-drawing-jam-13/"
+    },
+    {
+      "title": "USF men vs. Grace",
+      "date": "2026-12-08",
+      "time": "19:00",
+      "venue": "War Memorial at the Sobrato Center, 2335 Golden Gate Ave",
+      "neighborhood": "Lone Mountain",
+      "tags": [
+        "watch"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Dons men's basketball.",
+      "url": "https://usfdons.com/sports/mens-basketball/schedule"
     },
     {
       "title": "Young Urban Zen",
@@ -5108,6 +5350,20 @@
       "url": "https://www.augusthallsf.com/tm-event/the-pineapple-thief/"
     },
     {
+      "title": "Fatcake Club wildcard ride",
+      "date": "2026-12-10",
+      "time": "06:30",
+      "venue": "Conservatory of Flowers or Golden Gate Bridge (see ride call)",
+      "neighborhood": "Golden Gate Park",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "15–30 miles to a surprise bakery. The meeting spot is posted on Strava and Instagram the night before.",
+      "url": "https://www.fatcake.cc/rides"
+    },
+    {
       "title": "Breath meditation with Don Narin",
       "date": "2026-12-10",
       "time": "11:00",
@@ -5305,6 +5561,20 @@
       "url": "https://offbeatsf.com/event/latin-jazz-with-viajo-de-la-musica-2/2026-12-10/"
     },
     {
+      "title": "Adult flight night at House of Air",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "venue": "House of Air, 926 Mason St, Presidio",
+      "neighborhood": "Presidio",
+      "tags": [
+        "active"
+      ],
+      "cost": 20,
+      "cost_notes": "$20/hour, grip socks required, 18+",
+      "description": "Trampolines and dodgeball for grown-ups.",
+      "url": "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-68/"
+    },
+    {
       "title": "Bachata Thursdays at Cigar Bar",
       "date": "2026-12-10",
       "time": "19:00",
@@ -5347,6 +5617,21 @@
       "url": "https://www.ticketmaster.com/event/1C00647276314D13"
     },
     {
+      "title": "Silent Skate: silent disco on ice",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "venue": "Union Square ice rink",
+      "neighborhood": "Union Square",
+      "tags": [
+        "active",
+        "dance"
+      ],
+      "cost": 35,
+      "cost_notes": "$35",
+      "description": "Skate to three DJ channels on headphones.",
+      "url": "https://sf.funcheap.com/union-square-silent-disco-on-ice/"
+    },
+    {
       "title": "Trans Sangha community night",
       "date": "2026-12-10",
       "time": "19:00",
@@ -5359,6 +5644,20 @@
       "cost_notes": "Donation welcome",
       "description": "A meditation and community night by and for trans people. Newcomers welcome.",
       "url": "https://www.sfzc.org/event/trans-sangha-sangha-community-night-cc/2026-12-10/"
+    },
+    {
+      "title": "Warriors vs. Nuggets",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "venue": "Chase Center, 1 Warriors Way",
+      "neighborhood": "Mission Bay",
+      "tags": [
+        "watch"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Golden State hosts Denver at Chase Center.",
+      "url": "https://www.chasecenter.com/events/"
     },
     {
       "title": "HellaFunny Thursday Comedy Night",
@@ -6300,6 +6599,20 @@
       "url": "https://sf.funcheap.com/live-on-larkin-free-street-fest-2026-tenderloin-4/"
     },
     {
+      "title": "Winter Wonderland ice skating at Thrive City",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "venue": "Thrive City, outside Chase Center",
+      "neighborhood": "Mission Bay",
+      "tags": [
+        "active"
+      ],
+      "cost": null,
+      "cost_notes": "RSVP, see listing",
+      "description": "Skating on the plaza outside Chase Center.",
+      "url": "https://www.chasecenter.com/events/"
+    },
+    {
       "title": "Cow Hollow walking tour",
       "date": "2026-12-12",
       "time": "13:00",
@@ -6858,12 +7171,27 @@
       "neighborhood": "Castro",
       "tags": [
         "meet",
-        "serve"
+        "serve",
+        "active"
       ],
       "cost": 0,
       "cost_notes": "Free to watch; registration benefits SF AIDS Foundation",
       "description": "A holiday underwear run through the Castro.",
       "url": "https://sf.funcheap.com/santa-skivvies-run-castro-2026/"
+    },
+    {
+      "title": "Winter Wonderland ice skating at Thrive City",
+      "date": "2026-12-13",
+      "time": "11:00",
+      "venue": "Thrive City, outside Chase Center",
+      "neighborhood": "Mission Bay",
+      "tags": [
+        "active"
+      ],
+      "cost": null,
+      "cost_notes": "RSVP, see listing",
+      "description": "Skating on the plaza outside Chase Center.",
+      "url": "https://www.chasecenter.com/events/"
     },
     {
       "title": "Festival of the Moving Image",
@@ -6915,12 +7243,28 @@
       "neighborhood": "Golden Gate Park",
       "tags": [
         "dance",
-        "music"
+        "music",
+        "active"
       ],
       "cost": 0,
       "cost_notes": "Free",
       "description": "Roller skating to a DJ in the park.",
       "url": "https://sf.funcheap.com/golden-gate-park-sunday-roller-disco-party-sf-308/"
+    },
+    {
+      "title": "49ers vs. Rams (watch at Kezar Pub)",
+      "date": "2026-12-13",
+      "time": "13:25",
+      "venue": "Kezar Pub, 770 Stanyan St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "watch",
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "No cover; food and drinks for purchase",
+      "description": "The Rams rivalry game, on TV at the city's classic Niners bar.",
+      "url": "https://www.49ers.com/schedule/"
     },
     {
       "title": "eggcorn, Meredith Edgar, Minor Birds",
@@ -7432,6 +7776,69 @@
       "url": "https://www.act-sf.org/whats-on/2026-27-season/john-proctor-is-the-villain"
     },
     {
+      "title": "ODC Dance Commons drop-in classes",
+      "when": "Daily · 351 Shotwell St",
+      "tags": [
+        "dance"
+      ],
+      "description": "Ballet, contemporary, hip hop, house, tap, flamenco, hula, and Rhythm & Motion fusion, with absolute-beginner options. $23 drop-in; $14 with Arts Access.",
+      "url": "https://odc.dance/"
+    },
+    {
+      "title": "City Dance SF",
+      "when": "Weekly · 60 Brady St",
+      "tags": [
+        "dance"
+      ],
+      "description": "Street and studio styles: breaking, house, locking, hip hop, jazz funk, K-pop, and contemporary, plus pop-up classes with visiting choreographers.",
+      "url": "https://brokeassstuart.com/p/where-to-take-adult-dance-classes-in-san-francisco"
+    },
+    {
+      "title": "Dance Mission Theater classes",
+      "when": "Weekly · 3316 24th St",
+      "tags": [
+        "dance"
+      ],
+      "description": "About 50 adult classes a week, from hip hop to Afro-Caribbean to contemporary, for beginners through advanced.",
+      "url": "https://www.dancemissiontheater.org/"
+    },
+    {
+      "title": "LINES Dance Center open classes",
+      "when": "Daily · 26 7th St",
+      "tags": [
+        "dance"
+      ],
+      "description": "Alonzo King LINES Ballet's open ballet and contemporary classes, basics through advanced.",
+      "url": "https://linesballet.org/"
+    },
+    {
+      "title": "SF Ballet School adult drop-ins",
+      "when": "Weekly · 455 Franklin St",
+      "tags": [
+        "dance"
+      ],
+      "description": "Adult ballet and Horton technique, 60–90 minutes. $22 a class.",
+      "url": "https://www.sfballet.org/school/adult-ballet"
+    },
+    {
+      "title": "CANVAS Dance Arts",
+      "when": "Weekly · 5499 California St",
+      "tags": [
+        "dance"
+      ],
+      "description": "Adult drop-in dance in the Outer Richmond. $24 community rate.",
+      "url": "https://www.canvasdancearts.com/"
+    },
+    {
+      "title": "Pick School of Ballroom Dancing",
+      "when": "4-week series · 1532 Taraval St",
+      "tags": [
+        "dance"
+      ],
+      "description": "Group series in cha-cha, foxtrot, rumba, salsa, swing, tango, and waltz.",
+      "url": "https://brokeassstuart.com/p/where-to-take-adult-dance-classes-in-san-francisco"
+    },
+    {
       "title": "SF Zen Center daily zazen",
       "when": "Weekdays · 5:40 AM & 5:40 PM",
       "tags": [
@@ -7776,6 +8183,119 @@
       ],
       "description": "Help in the nursery, gardens, library, and events at the Botanical Garden, Conservatory, and Japanese Tea Garden. Requires a Gardens membership and orientation.",
       "url": "https://gggp.org/volunteer/"
+    },
+    {
+      "title": "November Project SF",
+      "when": "Tue, Wed & Fri · 6:29 AM",
+      "tags": [
+        "active"
+      ],
+      "description": "Free, all-levels outdoor workouts: Tuesday track at Kezar Stadium, Wednesday bodyweight at Dolores Park, and a different SF hill each Friday (posted on Instagram and Heylo).",
+      "url": "https://november-project.com/san-francisco-ca/"
+    },
+    {
+      "title": "Midnight Runners SF",
+      "when": "Wednesday evenings · Embarcadero Plaza",
+      "tags": [
+        "active"
+      ],
+      "description": "Free boot-camp-style party runs with music, for beginners through ultra runners. Check Instagram for the start time and route.",
+      "url": "https://www.instagram.com/midnightrunnerssf/"
+    },
+    {
+      "title": "Fatcake Club rides",
+      "when": "Mon, Tue & Thu · 6:30 AM",
+      "tags": [
+        "active"
+      ],
+      "description": "Free early group rides that end at a bakery; Mondays are for women, trans, and nonbinary riders. Ride calls go up on Strava. Dated rides are listed above.",
+      "url": "https://www.fatcake.cc/rides"
+    },
+    {
+      "title": "Ornot shop ride",
+      "when": "Tuesdays · 8:30 AM · Clement St",
+      "tags": [
+        "active"
+      ],
+      "description": "A free mixed-terrain ride from the Ornot shop in the Inner Richmond, back for coffee and donuts. Rain cancels.",
+      "url": "https://ornotbike.com/pages/showroom"
+    },
+    {
+      "title": "Pas Normal Studios rides",
+      "when": "Weekly · 799 Haight St",
+      "tags": [
+        "active"
+      ],
+      "description": "Social and training rides leave regularly from the Lower Haight store and café. Times are posted on its Strava club.",
+      "url": "https://pasnormalstudios.com/en-int/stores/san-francisco"
+    },
+    {
+      "title": "Rapha SF open rides",
+      "when": "Weekly · 2198 Filbert St",
+      "tags": [
+        "active"
+      ],
+      "description": "Free no-drop group rides from the Rapha clubhouse in the Marina.",
+      "url": "https://events.rapha.cc/rapha-sanfrancisco"
+    },
+    {
+      "title": "Marina Run Club",
+      "when": "Mon, Tue, Thu & Sat",
+      "tags": [
+        "active",
+        "meet"
+      ],
+      "description": "Runs from Marina Green (Tue & Thu 7 AM, Sat 8 AM long run), Thursday 5:30 PM, and Monday 6 PM track night at Kezar. Try a run free; membership unlocks the full calendar.",
+      "url": "https://luma.com/marinarunclub"
+    },
+    {
+      "title": "That Girl Run Club",
+      "when": "Wednesdays · 6 PM · Panhandle",
+      "tags": [
+        "active",
+        "meet"
+      ],
+      "description": "Free social runs for women and nonbinary runners from the Panhandle at Baker St.",
+      "url": "https://localnewsmatters.org/2026/04/07/sfs-that-girl-run-club-builds-connection-through-shared-miles/"
+    },
+    {
+      "title": "Slow Runners Club",
+      "when": "Sundays · 10 AM · Panhandle",
+      "tags": [
+        "active",
+        "meet"
+      ],
+      "description": "An unhurried social run from Baker & Oak. RSVP on Meetup.",
+      "url": "https://www.meetup.com/slowrunnerssf/"
+    },
+    {
+      "title": "SF FrontRunners",
+      "when": "Tue, Thu & Sat",
+      "tags": [
+        "active",
+        "meet"
+      ],
+      "description": "The LGBTQIA+ running club (allies welcome), with runs from the Ferry Building and Golden Gate Park.",
+      "url": "https://www.sffr.org/"
+    },
+    {
+      "title": "SF Road Runners Club",
+      "when": "Weekly group runs",
+      "tags": [
+        "active"
+      ],
+      "description": "The city's biggest running club, open to all paces.",
+      "url": "https://sfrrc.clubexpress.com"
+    },
+    {
+      "title": "Adult rec leagues",
+      "when": "Seasonal sign-ups",
+      "tags": [
+        "active",
+        "meet"
+      ],
+      "description": "Kickball, volleyball, dodgeball, pickleball, and more through Volo, ZogSports, Stonewall Sports (nonprofit kickball), and Outloud Sports (queer+). Join solo or with a team.",
+      "url": "https://www.volosports.com/san-francisco"
     }
   ]
 }

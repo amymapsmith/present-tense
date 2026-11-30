@@ -8,6 +8,8 @@ const TAG_LABELS = {
   comedy:  '<i class="ph ph-microphone-stage"></i> Comedy',
   theatre: '<i class="ph ph-mask-happy"></i> Theatre',
   film:    '<i class="ph ph-film-slate"></i> Film',
+  watch:   '<i class="ph ph-trophy"></i> Watch sports',
+  active:  '<i class="ph ph-person-simple-run"></i> Play sports',
   awe:     '<i class="ph ph-sparkle"></i> Awe',
 };
 
