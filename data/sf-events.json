@@ -1,1610 +1,7 @@
 {
-  "updated": "2026-12-01",
+  "updated": "2026-12-04",
   "_note": "Things to do around the city at any price, with a lean toward events that involve strangers, shared effort, or awe: the opposite of the cynic's retreat. Tags: serve (help out, including companionship for older adults), make (crafts, art-making, writing), meet (games, book clubs, swaps, street fairs, markets, lightings, community outings), dance (salsa, bachata, swing, and other social dancing), music (live music at any price), comedy (stand-up and improv), theatre (plays, musicals, opera, drag, ballet), film (screenings and film events), watch (sports to watch: major pro teams like the Warriors, 49ers, Giants, and Valkyries, big games coming through town, and watch parties), active (sports and fitness to join: run clubs, group rides, rec leagues), awe (feel small in a good way, including meditation). Sources include Funcheap, KQED, SF Public Library (sfpl.org/events), Humanitix, offbeatSF, SalsaVida, SF Zen Center (sfzc.org/calendar), Grace Cathedral, and organizers. Confirm details with organizers before going.",
   "events": [
-    {
-      "title": "Fatcake Club Headlands ride",
-      "date": "2026-12-01",
-      "time": "06:30",
-      "venue": "Golden Gate Bridge Welcome Center (south side)",
-      "neighborhood": "Presidio",
-      "tags": [
-        "active"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "25 miles over the bridge to the Marin Headlands, then pastries at Arsicault around 8 AM. Full and shorter routes.",
-      "url": "https://www.fatcake.cc/rides"
-    },
-    {
-      "title": "Rohatsu sesshin at Sokoji",
-      "date": "2026-12-01",
-      "time": "07:30",
-      "venue": "Sokoji, 1691 Laguna St",
-      "neighborhood": "Japantown",
-      "tags": [
-        "awe"
-      ],
-      "cost": null,
-      "cost_notes": "Check with temple",
-      "description": "The Japantown temple's week of intensive zazen, Dec 1 to 8.",
-      "url": "https://www.sokoji.org/eventcalendar/rohatsu-sesshin-"
-    },
-    {
-      "title": "Ornot Tuesday shop ride",
-      "date": "2026-12-01",
-      "time": "08:30",
-      "venue": "Ornot, Clement St at 2nd Ave",
-      "neighborhood": "Inner Richmond",
-      "tags": [
-        "active"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, rain cancels",
-      "description": "A mixed-terrain city ride (gravel or mountain bike) that returns to the shop around 10 for coffee and donuts.",
-      "url": "https://ornotbike.com/pages/showroom"
-    },
-    {
-      "title": "Inscribe: World AIDS Day chalk memorial",
-      "date": "2026-12-01",
-      "time": "09:00",
-      "venue": "18th & Castro St",
-      "neighborhood": "Castro",
-      "tags": [
-        "awe",
-        "serve"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Write names of people lost to AIDS in rainbow chalk on the street. Chalk provided.",
-      "url": "https://sf.funcheap.com/inscribe-2026-sfs-world-aids-day-chalk-memorial-castro/"
-    },
-    {
-      "title": "Legion of Honor free first Tuesday",
-      "date": "2026-12-01",
-      "time": "09:30",
-      "venue": "Legion of Honor, Lincoln Park",
-      "neighborhood": "Outer Richmond",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, timed ticket",
-      "description": "Free general admission for everyone on the first Tuesday.",
-      "url": "https://sf.funcheap.com/legion-of-honor-museum-free-day-first-tuesdays-68/"
-    },
-    {
-      "title": "de Young free first Tuesday",
-      "date": "2026-12-01",
-      "time": "09:30",
-      "venue": "de Young Museum, Golden Gate Park",
-      "neighborhood": "Golden Gate Park",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, timed ticket",
-      "description": "Free general admission for everyone on the first Tuesday.",
-      "url": "https://sf.funcheap.com/de-young-museum-free-day-first-tuesdays-70/"
-    },
-    {
-      "title": "Conservatory of Flowers free day",
-      "date": "2026-12-01",
-      "time": "10:00",
-      "venue": "Conservatory of Flowers, Golden Gate Park",
-      "neighborhood": "Golden Gate Park",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Wander the Victorian glasshouse and its tropical plants for free.",
-      "url": "https://sf.funcheap.com/sfs-conservatory-of-flowers-free-first-tuesdays-golden-gate-park-73/"
-    },
-    {
-      "title": "World AIDS Day observance",
-      "date": "2026-12-01",
-      "time": "11:30",
-      "venue": "National AIDS Memorial Grove, Golden Gate Park",
-      "neighborhood": "Golden Gate Park",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, RSVP recommended",
-      "description": "The national World AIDS Day remembrance in the memorial grove.",
-      "url": "https://sf.funcheap.com/world-aids-day-2026-memorial-gathering-golden-gate-park-sf/"
-    },
-    {
-      "title": "Bocce ball",
-      "date": "2026-12-01",
-      "time": "13:30",
-      "venue": "North Beach Library, 850 Columbus Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "meet",
-        "active"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "Friendly bocce games with neighbors.",
-      "url": "https://sfpl.org/events/2026/12/01/activity-bocce-ball"
-    },
-    {
-      "title": "Hojalata tin ornaments",
-      "date": "2026-12-01",
-      "time": "15:00",
-      "venue": "Presidio Library, 3150 Sacramento St",
-      "neighborhood": "Presidio Heights",
-      "tags": [
-        "make"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "Make Mexican-style punched-tin holiday ornaments.",
-      "url": "https://sfpl.org/events/2026/12/01/workshop-hojalata-ornaments"
-    },
-    {
-      "title": "GG Amos",
-      "date": "2026-12-01",
-      "time": "16:00",
-      "venue": "The Saloon, 1232 Grant Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A West Coast blues singer-guitarist in the afternoon.",
-      "url": "https://offbeatsf.com/event/gg-amos-11/2026-12-01/"
-    },
-    {
-      "title": "Project Open Hand kitchen tours",
-      "date": "2026-12-01",
-      "time": "17:00",
-      "venue": "Project Open Hand, 730 Polk St",
-      "neighborhood": "Tenderloin",
-      "tags": [
-        "serve"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, register",
-      "description": "Tour the kitchen that cooks medically tailored meals, and learn how to volunteer.",
-      "url": "https://sf.funcheap.com/world-aids-day-free-kitchen-tours-bites-project-open-hand/"
-    },
-    {
-      "title": "Watercolor painting night",
-      "date": "2026-12-01",
-      "time": "17:30",
-      "venue": "West Portal Library, 190 Lenox Way",
-      "neighborhood": "West Portal",
-      "tags": [
-        "make"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "Paint cheerful tropical-fruit characters in watercolor.",
-      "url": "https://sfpl.org/events/2026/12/01/workshop-painting-tropical-fruit-friends-watercolor"
-    },
-    {
-      "title": "Lara Louise",
-      "date": "2026-12-01",
-      "time": "18:00",
-      "venue": "North Beach Restaurant, 1512 Stockton St",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Jazz, bossa nova, and folk over dinner.",
-      "url": "https://offbeatsf.com/event/lara-louise-8/2026-12-01/"
-    },
-    {
-      "title": "Free Yoga on the Labyrinth for Giving Tuesday",
-      "date": "2026-12-01",
-      "time": "18:15",
-      "venue": "Grace Cathedral, 1100 California St",
-      "neighborhood": "Nob Hill",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A special free session of the weekly labyrinth yoga class, with live music.",
-      "url": "https://gracecathedral.org/calendar-events/yoga-on-the-labyrinth-giving-tuesday-2026/"
-    },
-    {
-      "title": "Curiosity Guild: Bonus Round",
-      "date": "2026-12-01",
-      "time": "18:30",
-      "venue": "Public Works, 161 Erie St",
-      "neighborhood": "Mission",
-      "tags": [
-        "meet"
-      ],
-      "cost": null,
-      "cost_notes": "See listing",
-      "description": "A curiosity-driven social night.",
-      "url": "https://www.tixr.com/groups/publicsf/events/curiosity-guild-bonus-round-216276"
-    },
-    {
-      "title": "West Coast Blues Revue",
-      "date": "2026-12-01",
-      "time": "18:30",
-      "venue": "Biscuits & Blues, 401 Mason St",
-      "neighborhood": "Union Square",
-      "tags": [
-        "music"
-      ],
-      "cost": 15,
-      "cost_notes": "$15",
-      "description": "Rotating Bay Area blues players led by Hal Petcher.",
-      "url": "https://offbeatsf.com/event/the-west-coast-blues-revue-live-blues/2026-12-01/"
-    },
-    {
-      "title": "Warriors vs. Jazz",
-      "date": "2026-12-01",
-      "time": "19:00",
-      "venue": "Chase Center, 1 Warriors Way",
-      "neighborhood": "Mission Bay",
-      "tags": [
-        "watch"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Golden State hosts Utah at Chase Center.",
-      "url": "https://www.chasecenter.com/events/"
-    },
-    {
-      "title": "Frankie Marcos",
-      "date": "2026-12-01",
-      "time": "19:30",
-      "venue": "Punch Line, 444 Battery St",
-      "neighborhood": "Financial District",
-      "tags": [
-        "comedy"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Stand-up.",
-      "url": "https://www.ticketmaster.com/event/1C0064C9CD5B8575"
-    },
-    {
-      "title": "Gaucho Jazz at DecoDance",
-      "date": "2026-12-01",
-      "time": "19:30",
-      "venue": "DecoDance Bar, 1160 Polk St",
-      "neighborhood": "Polk Gulch",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Hot-club-style Gypsy jazz.",
-      "url": "https://offbeatsf.com/event/gaucho-jazz-2/2026-12-01/"
-    },
-    {
-      "title": "Hal Bigler Band",
-      "date": "2026-12-01",
-      "time": "19:30",
-      "venue": "Comstock Saloon, 155 Columbus Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Traditional jazz and swing.",
-      "url": "https://offbeatsf.com/event/hal-bigler-band-2/2026-12-01/"
-    },
-    {
-      "title": "Hayes Valley Comedy Night",
-      "date": "2026-12-01",
-      "time": "19:30",
-      "venue": "The Function, 1414 Market St",
-      "neighborhood": "Civic Center",
-      "tags": [
-        "comedy"
-      ],
-      "cost": 0,
-      "cost_notes": "Free with RSVP, two-drink minimum",
-      "description": "A weekly free stand-up night at a small club with an upstairs lounge.",
-      "url": "https://sf.funcheap.com/free-sf-hayes-valley-comedy-night-at-the-function-every-tuesday-23/"
-    },
-    {
-      "title": "Small Town Gay Bar (20th anniversary)",
-      "date": "2026-12-01",
-      "time": "19:30",
-      "venue": "Castro Theatre, 429 Castro St",
-      "neighborhood": "Castro",
-      "tags": [
-        "film"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "A 4K restoration of the documentary about gay bars in the rural South.",
-      "url": "https://thecastro.com/events/small-town-gay-bar"
-    },
-    {
-      "title": "Gauri B: Years in the Breaking",
-      "date": "2026-12-01",
-      "time": "20:00",
-      "venue": "The Chapel, 777 Valencia St",
-      "neighborhood": "Mission",
-      "tags": [
-        "comedy"
-      ],
-      "cost": 35,
-      "cost_notes": "$35",
-      "description": "A stand-up show.",
-      "url": "https://wl.seetickets.us/event/gauri-b-years-in-the-breaking/700616"
-    },
-    {
-      "title": "Local Edition Jazz Orchestra",
-      "date": "2026-12-01",
-      "time": "20:00",
-      "venue": "Local Edition, 691 Market St",
-      "neighborhood": "Financial District",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A weekly big band in a basement bar.",
-      "url": "https://offbeatsf.com/event/local-edition-jazz-orchestra-big-band-tuesday/2026-12-01/"
-    },
-    {
-      "title": "North Beach Django",
-      "date": "2026-12-01",
-      "time": "20:00",
-      "venue": "Paris 75, 515 Broadway",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A jazz manouche jam in the style of Django Reinhardt.",
-      "url": "https://offbeatsf.com/event/the-north-beach-django-jazz-trio-8-2/2026-12-01/"
-    },
-    {
-      "title": "Smith Dobson Jazz Special open jam",
-      "date": "2026-12-01",
-      "time": "20:00",
-      "venue": "Specs' Twelve Adler Museum Cafe, 12 Saroyan Pl",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A first-Tuesday open jazz jam in one of North Beach's oldest bars. Bring an instrument or just listen.",
-      "url": "https://offbeatsf.com/event/smith-dobson-jazz-special/2026-12-01/"
-    },
-    {
-      "title": "Chris Siebert",
-      "date": "2026-12-01",
-      "time": "20:30",
-      "venue": "Royal Cuckoo Organ Lounge, 3202 Mission St",
-      "neighborhood": "Bernal Heights",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Vintage jazz and blues on the Hammond organ.",
-      "url": "https://offbeatsf.com/event/chris-siebert-2/2026-12-01/"
-    },
-    {
-      "title": "Jalen Ngonda",
-      "date": "2026-12-01",
-      "time": "",
-      "venue": "August Hall, 420 Mason St",
-      "neighborhood": "Union Square",
-      "tags": [
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Retro soul singer, with Brooke Combe.",
-      "url": "https://www.augusthallsf.com/tm-event/jalen-ngonda-doctrine-of-love-tour/"
-    },
-    {
-      "title": "Japanese Tea Garden free hour",
-      "date": "2026-12-02",
-      "time": "09:00",
-      "venue": "Japanese Tea Garden, Golden Gate Park",
-      "neighborhood": "Golden Gate Park",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free 9–10am",
-      "description": "A quiet hour among the maples and koi ponds before the crowds.",
-      "url": "https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-466/"
-    },
-    {
-      "title": "GLBT History Museum free day",
-      "date": "2026-12-02",
-      "time": "11:00",
-      "venue": "GLBT Historical Society Museum, 4127 18th St",
-      "neighborhood": "Castro",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Free admission to the queer history museum on first Wednesdays.",
-      "url": "https://sf.funcheap.com/sfs-glbt-history-museum-free-first-wednesday-49/"
-    },
-    {
-      "title": "YBCA free admission day",
-      "date": "2026-12-02",
-      "time": "11:00",
-      "venue": "Yerba Buena Center for the Arts, 701 Mission St",
-      "neighborhood": "SoMa",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Free entry to the galleries at Yerba Buena Center for the Arts.",
-      "url": "https://sf.funcheap.com/free-admission-day-at-yerba-buena-center-for-the-arts-ybca-164/"
-    },
-    {
-      "title": "Book exchange",
-      "date": "2026-12-02",
-      "time": "13:00",
-      "venue": "Golden Gate Valley Library, 1801 Green St",
-      "neighborhood": "Pacific Heights",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "Bring a book, take a book, talk books.",
-      "url": "https://sfpl.org/events/2026/12/02/social-book-exchange"
-    },
-    {
-      "title": "Tai chi",
-      "date": "2026-12-02",
-      "time": "13:30",
-      "venue": "Anza Library, 550 37th Ave",
-      "neighborhood": "Outer Richmond",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "A free tai chi class at the branch library.",
-      "url": "https://sfpl.org/events/2026/12/02/activity-tai-chi"
-    },
-    {
-      "title": "Storytelling for adults",
-      "date": "2026-12-02",
-      "time": "14:30",
-      "venue": "Golden Gate Valley Library, 1801 Green St",
-      "neighborhood": "Pacific Heights",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "Share a story or just listen in a small, friendly circle.",
-      "url": "https://sfpl.org/events/2026/12/02/social-storytelling-adults"
-    },
-    {
-      "title": "Civic Center tree lighting",
-      "date": "2026-12-02",
-      "time": "16:00",
-      "venue": "Civic Center Plaza",
-      "neighborhood": "Civic Center",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "The city lights a 50-foot fir in front of City Hall, with Santa.",
-      "url": "https://sf.funcheap.com/free-civic-center-tree-lighting-50foot-fir-santa-sf/"
-    },
-    {
-      "title": "Jose Simioni Trio",
-      "date": "2026-12-02",
-      "time": "16:30",
-      "venue": "The Saloon, 1232 Grant Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "An improvisational jazz trio with guitar and vocals.",
-      "url": "https://offbeatsf.com/event/jose-simioni-trio/2026-12-02/"
-    },
-    {
-      "title": "Carington Swing",
-      "date": "2026-12-02",
-      "time": "17:00",
-      "venue": "Scopo Divino, 2800 California St",
-      "neighborhood": "Lower Pacific Heights",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "1930s Parisian-style jazz guitar.",
-      "url": "https://offbeatsf.com/event/carrington-swing/2026-12-02/"
-    },
-    {
-      "title": "Tori Roze and Johnny Alexander",
-      "date": "2026-12-02",
-      "time": "17:00",
-      "venue": "The Grove, 690 Mission St",
-      "neighborhood": "SoMa",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Acoustic happy-hour music.",
-      "url": "https://offbeatsf.com/event/tori-roze-and-johnny-alexander/2026-12-02/"
-    },
-    {
-      "title": "Silent book club",
-      "date": "2026-12-02",
-      "time": "17:30",
-      "venue": "Park Library, 1833 Page St",
-      "neighborhood": "Haight-Ashbury",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "Bring a book, read in company, chat after.",
-      "url": "https://sfpl.org/events/2026/12/02/book-club-silent-book-club-magnolia"
-    },
-    {
-      "title": "Lara Louise",
-      "date": "2026-12-02",
-      "time": "18:00",
-      "venue": "North Beach Restaurant, 1512 Stockton St",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Jazz, bossa nova, and folk over dinner.",
-      "url": "https://offbeatsf.com/event/lara-louise-8/2026-12-02/"
-    },
-    {
-      "title": "Le Jazz Hot",
-      "date": "2026-12-02",
-      "time": "18:00",
-      "venue": "Scopo Divino, 2800 California St",
-      "neighborhood": "Lower Pacific Heights",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Django- and Grappelli-style swing.",
-      "url": "https://offbeatsf.com/event/le-jazz-hot-3-2/2026-12-02/"
-    },
-    {
-      "title": "Safe Words: comedy & hot dogs",
-      "date": "2026-12-02",
-      "time": "18:00",
-      "venue": "Eagle Tavern, 398 12th St",
-      "neighborhood": "SoMa",
-      "tags": [
-        "comedy"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, donations welcome",
-      "description": "A monthly stand-up show with hot dogs.",
-      "url": "https://sf.funcheap.com/safe-words-comedy-hot-dogs-sf-125/"
-    },
-    {
-      "title": "Santacon, with the original Santas",
-      "date": "2026-12-02",
-      "time": "18:00",
-      "venue": "Roxie Theater, 3117 16th St",
-      "neighborhood": "Mission",
-      "tags": [
-        "film"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "A doc on SF's SantaCon, with John Law and Rob Schmitt in person.",
-      "url": "https://roxie.com/film/santacon-2/"
-    },
-    {
-      "title": "Yoga with Tendwell Collective",
-      "date": "2026-12-02",
-      "time": "18:00",
-      "venue": "Ingleside Library, 1298 Ocean Ave",
-      "neighborhood": "Ingleside",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "A free community yoga class at the library.",
-      "url": "https://sfpl.org/events/2026/12/02/workshop-yoga-tendwell-collective"
-    },
-    {
-      "title": "Drink & Draw",
-      "date": "2026-12-02",
-      "time": "18:30",
-      "venue": "The Knockout, 3223 Mission St",
-      "neighborhood": "Bernal Heights",
-      "tags": [
-        "make"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A drop-in drawing night at a neighborhood bar.",
-      "url": "https://sf.funcheap.com/drink-draw-art-event-raffle-the-knockout-148/"
-    },
-    {
-      "title": "Intro to personal safety & self-defense",
-      "date": "2026-12-02",
-      "time": "18:30",
-      "venue": "Secret SF location (sent with RSVP)",
-      "neighborhood": "",
-      "tags": [
-        "active"
-      ],
-      "cost": 0,
-      "cost_notes": "Free with RSVP",
-      "description": "A beginner self-defense class.",
-      "url": "https://sf.funcheap.com/intro-to-personal-safety-self-defense-class-sf-103/"
-    },
-    {
-      "title": "SF State rooftop stargazing",
-      "date": "2026-12-02",
-      "time": "18:30",
-      "venue": "SFSU Observatory, Thornton Hall",
-      "neighborhood": "Lake Merced",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, weather permitting",
-      "description": "The last stargazing night of the year: look through a big telescope with strangers and an astronomer.",
-      "url": "https://sf.funcheap.com/sf-states-free-public-rooftop-stargazing-nights-w-huge-telescope-final-week-of-2026/"
-    },
-    {
-      "title": "Beer with Soul",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "venue": "Otherwise Brewing, 1402 Grant Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Live music at a North Beach brewery.",
-      "url": "https://offbeatsf.com/event/beers-with-soul-2-2/2026-12-02/"
-    },
-    {
-      "title": "David Parker Quintet",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "venue": "Sheba Piano Lounge, 1419 Fillmore St",
-      "neighborhood": "Fillmore",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Jazz at an Ethiopian piano lounge in the Fillmore.",
-      "url": "https://offbeatsf.com/event/david-parker-quintet-2/2026-12-02/"
-    },
-    {
-      "title": "SF Buddhist Center sangha night",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "venue": "SF Buddhist Center, 37 Bartlett St",
-      "neighborhood": "Mission",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "$10–$20 suggested",
-      "description": "Meditation, a talk, and tea with the community. Introductions for newcomers.",
-      "url": "https://sfbuddhistcenter.org/wednesday-sangha-nights-practicing-in-community/"
-    },
-    {
-      "title": "The Charles Unger Experience",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "venue": "Ti Piacera, 1507 Polk St",
-      "neighborhood": "Polk Gulch",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Sax-led jazz, soul, and funk.",
-      "url": "https://offbeatsf.com/event/the-charles-unger-experience/2026-12-02/"
-    },
-    {
-      "title": "The Neighbourhood",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "venue": "Bill Graham Civic Auditorium, 99 Grove St",
-      "neighborhood": "Civic Center",
-      "tags": [
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Sold out",
-      "description": "The alt-pop band with Nessa Barrett and Noise Dept.",
-      "url": "https://billgrahamcivic.com/events/the-neighbourhood-261202"
-    },
-    {
-      "title": "The Nick Rossi Quartet",
-      "date": "2026-12-02",
-      "time": "19:00",
-      "venue": "Keys Jazz Bistro, 498 Broadway",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 30,
-      "cost_notes": "$30",
-      "description": "A seated jazz set at a North Beach supper club.",
-      "url": "https://offbeatsf.com/event/the-nick-rossi-quartet/2026-12-02/"
-    },
-    {
-      "title": "Cameron Winter at Carnegie Hall (35mm)",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "venue": "Castro Theatre, 429 Castro St",
-      "neighborhood": "Castro",
-      "tags": [
-        "film",
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "A concert film on the big screen. Late show at 9:45.",
-      "url": "https://thecastro.com/events/cameron-winter-at-carnegie-hall-261202"
-    },
-    {
-      "title": "El Timbón casino salsa",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "venue": "Upcider, 1160 Polk St",
-      "neighborhood": "Lower Nob Hill",
-      "tags": [
-        "dance"
-      ],
-      "cost": 0,
-      "cost_notes": "Free before 11pm, $10 after, 21+",
-      "description": "An all-levels Cuban (casino) salsa class at 7:30, open dancing from 9.",
-      "url": "https://www.salsavida.com/event/sf-bay-area/san-francisco/el-timbon/"
-    },
-    {
-      "title": "El Valenciano Latin Wednesdays",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "venue": "El Valenciano, 1153 Valencia St",
-      "neighborhood": "Mission",
-      "tags": [
-        "dance"
-      ],
-      "cost": 15,
-      "cost_notes": "$12 presale by 5pm, $15 at door",
-      "description": "Bachata lesson at 7:30, salsa On2 at 8:15, then salsa, bachata, and cha-cha until late.",
-      "url": "https://www.salsavida.com/event/sf-bay-area/san-francisco/el-valenciano-latin-wednesdays/"
-    },
-    {
-      "title": "Michelle Collins",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "venue": "Cobb's Comedy Club, 915 Columbus Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "comedy"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Stand-up.",
-      "url": "https://www.ticketmaster.com/event/1C0065284063930E"
-    },
-    {
-      "title": "Scott Capurro Has Friends",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "venue": "Punch Line, 444 Battery St",
-      "neighborhood": "Financial District",
-      "tags": [
-        "comedy"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "The SF comic and guests.",
-      "url": "https://www.ticketmaster.com/event/1C006509C88A3E41"
-    },
-    {
-      "title": "Wednesday Comedy Night",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "venue": "The Function, 1414 Market St",
-      "neighborhood": "Civic Center",
-      "tags": [
-        "comedy"
-      ],
-      "cost": 0,
-      "cost_notes": "Free with RSVP, two-drink minimum",
-      "description": "A weekly free stand-up night at a small club with an upstairs lounge.",
-      "url": "https://sf.funcheap.com/free-comedy-night-every-wednesday-at-the-function-sf-24/"
-    },
-    {
-      "title": "Wednesday dharma talk: Abbot Tenzen David Zimmerman",
-      "date": "2026-12-02",
-      "time": "19:30",
-      "venue": "SF Zen Center, 300 Page St",
-      "neighborhood": "Hayes Valley",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A free public dharma talk at City Center. Everyone is welcome.",
-      "url": "https://www.sfzc.org/event/wednesday-730-pm-dharma-talk-abbot-tenzen-david-zimmerman-livestream-onsite-12-2/"
-    },
-    {
-      "title": "Aaron Hammerman",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Comstock Saloon, 155 Columbus Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Live music in a historic saloon.",
-      "url": "https://offbeatsf.com/event/aaron-hammerman/2026-12-02/"
-    },
-    {
-      "title": "Eloise: The Drama Queen Tour",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "The Fillmore, 1805 Geary Blvd",
-      "neighborhood": "Western Addition",
-      "tags": [
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Eloise on tour at the Fillmore.",
-      "url": "https://www.ticketmaster.com/eloise-the-drama-queen-tour-san-francisco-california-12-02-2026/event/1C0064EA7F41710E"
-    },
-    {
-      "title": "Guajirón Cuban orchestra",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Blondie's Bar, 540 Valencia St",
-      "neighborhood": "Mission",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A Cuban orchestra's monthly residency. There tends to be dancing.",
-      "url": "https://offbeatsf.com/event/guarjiron/2026-12-02/"
-    },
-    {
-      "title": "Jazz jam at Stookey's",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Stookey's Blue Room, 891 Bush St",
-      "neighborhood": "Nob Hill",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A drop-in jazz jam led by rotating musicians.",
-      "url": "https://offbeatsf.com/event/jazz-jam-session-2/2026-12-02/"
-    },
-    {
-      "title": "L'Rain",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Rickshaw Stop, 155 Fell St",
-      "neighborhood": "Hayes Valley",
-      "tags": [
-        "music"
-      ],
-      "cost": 26,
-      "cost_notes": "$26",
-      "description": "Experimental soul with ZAYALLCAPS and Cole Pulice.",
-      "url": "https://wl.seetickets.us/event/lrain/697892"
-    },
-    {
-      "title": "Live salsa at Blondie's",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Blondie's Bar, 540 Valencia St",
-      "neighborhood": "Mission",
-      "tags": [
-        "dance",
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A live salsa band in a Mission bar, with room to dance.",
-      "url": "https://www.salsavida.com/event/sf-bay-area/san-francisco/live-salsa-at-blondies-bar-sf/"
-    },
-    {
-      "title": "Magic School Busk",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Persona, 685 Sutter St",
-      "neighborhood": "Union Square",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A funk, soul, and Latin busking collective, indoors for the night.",
-      "url": "https://offbeatsf.com/event/magic-school-busk-4/2026-12-02/"
-    },
-    {
-      "title": "Rotating Bands at the Lion's Den",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Lion's Den, 57 Wentworth Pl",
-      "neighborhood": "Chinatown",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-02/"
-    },
-    {
-      "title": "Sheldon Alexander",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "Dawn Club, 10 Annie St",
-      "neighborhood": "SoMa",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Live jazz in a basement cocktail bar off Market.",
-      "url": "https://offbeatsf.com/event/sheldon-alexander-feat-veotis-latchison/2026-12-02/"
-    },
-    {
-      "title": "The Buttertones",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "venue": "The Independent, 628 Divisadero St",
-      "neighborhood": "NoPa",
-      "tags": [
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Surf-noir rock with Alex Vile and Goldtooth.",
-      "url": "https://www.theindependentsf.com/tm-event/the-buttertones/"
-    },
-    {
-      "title": "Chris Siebert",
-      "date": "2026-12-02",
-      "time": "20:30",
-      "venue": "Royal Cuckoo Organ Lounge, 3202 Mission St",
-      "neighborhood": "Bernal Heights",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Vintage jazz and blues on the Hammond organ.",
-      "url": "https://offbeatsf.com/event/chris-siebert-2/2026-12-02/"
-    },
-    {
-      "title": "Emo Night Karaoke",
-      "date": "2026-12-02",
-      "time": "21:00",
-      "venue": "Bottom of the Hill, 1233 17th St",
-      "neighborhood": "Potrero Hill",
-      "tags": [
-        "music"
-      ],
-      "cost": 15,
-      "cost_notes": "$15 adv, $25 door",
-      "description": "Sing your emo favorites with a room full of strangers.",
-      "url": "http://www.bottomofthehill.com/20261202.html"
-    },
-    {
-      "title": "The Editorials",
-      "date": "2026-12-02",
-      "time": "21:00",
-      "venue": "Local Edition, 691 Market St",
-      "neighborhood": "Financial District",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Live music in a basement bar on Market.",
-      "url": "https://offbeatsf.com/event/the-editorials-3/2026-12-02/"
-    },
-    {
-      "title": "The Fault Line Trio with Jay Sanders",
-      "date": "2026-12-02",
-      "time": "21:15",
-      "venue": "Black Cat Jazz Supper Club, 400 Eddy St",
-      "neighborhood": "Tenderloin",
-      "tags": [
-        "music"
-      ],
-      "cost": 20,
-      "cost_notes": "$20",
-      "description": "Jazz at a Tenderloin supper club.",
-      "url": "https://offbeatsf.com/event/the-fault-line-trio-with-jay-sanders/2026-12-02/"
-    },
-    {
-      "title": "The Door Slammers",
-      "date": "2026-12-02",
-      "time": "21:30",
-      "venue": "The Saloon, 1232 Grant Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Late-night rock and blues.",
-      "url": "https://offbeatsf.com/event/the-door-slammers/2026-12-02/"
-    },
-    {
-      "title": "Patch Bay artist talk: Sheena Dham",
-      "date": "2026-12-02",
-      "time": "",
-      "venue": "Gray Area, 2665 Mission St",
-      "neighborhood": "Mission",
-      "tags": [
-        "meet",
-        "awe"
-      ],
-      "cost": null,
-      "cost_notes": "See listing",
-      "description": "An artist talk at the art-and-tech center.",
-      "url": "https://grayarea.org/event/patch-bay-interactive-worlds-ai-figma-workshop-2-2-2-2/"
-    },
-    {
-      "title": "The Carpenters Songbook",
-      "date": "2026-12-02",
-      "time": "",
-      "venue": "Orpheum Theatre, 1192 Market St",
-      "neighborhood": "Civic Center",
-      "tags": [
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "A tribute concert of Carpenters hits.",
-      "url": "https://us.atgtickets.com/events/carpenters-songbook/orpheum-theatre/"
-    },
-    {
-      "title": "Fatcake Club First Thursdays: Donut Alley",
-      "date": "2026-12-03",
-      "time": "06:30",
-      "venue": "Golden Gate Bridge, north vista point",
-      "neighborhood": "Presidio",
-      "tags": [
-        "active"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "30 miles through Marin to Donut Alley, with three route options. Check Strava for the ride call.",
-      "url": "https://www.fatcake.cc/rides"
-    },
-    {
-      "title": "Museum of Craft and Design free day",
-      "date": "2026-12-03",
-      "time": "12:00",
-      "venue": "Museum of Craft and Design, 2569 3rd St",
-      "neighborhood": "Dogpatch",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Free admission on first Thursdays.",
-      "url": "https://sf.funcheap.com/free-first-thursdays-at-sfs-museum-of-craft-and-design-18/"
-    },
-    {
-      "title": "Wild Goose qigong",
-      "date": "2026-12-03",
-      "time": "14:00",
-      "venue": "Presidio Library, 3150 Sacramento St",
-      "neighborhood": "Presidio Heights",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, library program",
-      "description": "Flowing qigong movement practice, open to all.",
-      "url": "https://sfpl.org/events/2026/12/03/activity-wild-goose-qigong"
-    },
-    {
-      "title": "Chris Ford",
-      "date": "2026-12-03",
-      "time": "16:00",
-      "venue": "The Saloon, 1232 Grant Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Blues and roots at the oldest bar in the city.",
-      "url": "https://offbeatsf.com/event/chris-ford-2/2026-12-03/"
-    },
-    {
-      "title": "Austin Wazz of Analog Dog",
-      "date": "2026-12-03",
-      "time": "17:00",
-      "venue": "The Grove, 690 Mission St",
-      "neighborhood": "SoMa",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Acoustic happy-hour music.",
-      "url": "https://offbeatsf.com/event/austin-wazz-of-analog-dog/2026-12-03/"
-    },
-    {
-      "title": "Downtown First Thursdays block party",
-      "date": "2026-12-03",
-      "time": "17:00",
-      "venue": "2nd St between Market & Howard",
-      "neighborhood": "SoMa",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free with RSVP",
-      "description": "A monthly downtown street party with live performances and art.",
-      "url": "https://sf.funcheap.com/sfs-free-dft-monthly-block-party-downtown-first-thursdays-2026-11/"
-    },
-    {
-      "title": "PIER 39 tree lighting & \"snowfall\"",
-      "date": "2026-12-03",
-      "time": "17:00",
-      "venue": "PIER 39",
-      "neighborhood": "Fisherman's Wharf",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A 60-foot tree lighting with falling \"snow.\"",
-      "url": "https://sf.funcheap.com/pier-39s-60foot-christmas-tree-lighting-snow-fall-sf/"
-    },
-    {
-      "title": "Choral evensong",
-      "date": "2026-12-03",
-      "time": "17:30",
-      "venue": "Grace Cathedral, 1100 California St",
-      "neighborhood": "Nob Hill",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "The Grace Cathedral Choir of Men sings a midweek evensong.",
-      "url": "https://gracecathedral.org/calendar-events/choral-evensong-in-person-and-livestream-6/2026-12-03/"
-    },
-    {
-      "title": "Art Space Polk holiday market",
-      "date": "2026-12-03",
-      "time": "18:00",
-      "venue": "1170 Sutter St",
-      "neighborhood": "Lower Nob Hill",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free with RSVP",
-      "description": "A holiday market of rotating local artists and makers.",
-      "url": "https://sf.funcheap.com/art-space-polk-holiday-market-sf/"
-    },
-    {
-      "title": "Lower Polk / Tenderloin art walk",
-      "date": "2026-12-03",
-      "time": "18:00",
-      "venue": "Lower Polk",
-      "neighborhood": "Tenderloin",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A monthly walk through galleries and pop-ups in the Trendyloin.",
-      "url": "https://sf.funcheap.com/lower-polk-tl-art-walk-trendyloin-137/"
-    },
-    {
-      "title": "SF Buddhist Center intro to meditation",
-      "date": "2026-12-03",
-      "time": "18:00",
-      "venue": "SF Buddhist Center, 37 Bartlett St",
-      "neighborhood": "Mission",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "$10–$15 suggested",
-      "description": "A weekly drop-in introduction to meditation. No experience needed.",
-      "url": "https://sfbuddhistcenter.org/events/introduction-to-meditation/"
-    },
-    {
-      "title": "Viajó de la Música",
-      "date": "2026-12-03",
-      "time": "18:00",
-      "venue": "Scopo Divino, 2800 California St",
-      "neighborhood": "Lower Pacific Heights",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Latin jazz and boleros.",
-      "url": "https://offbeatsf.com/event/latin-jazz-with-viajo-de-la-musica-2/2026-12-03/"
-    },
-    {
-      "title": "SF State rooftop stargazing",
-      "date": "2026-12-03",
-      "time": "18:30",
-      "venue": "SFSU Observatory, Thornton Hall",
-      "neighborhood": "Lake Merced",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Free, weather permitting",
-      "description": "Look through a big telescope with strangers and an astronomer.",
-      "url": "https://sf.funcheap.com/sf-states-free-public-rooftop-stargazing-nights-w-huge-telescope-final-week-of-2026-2/"
-    },
-    {
-      "title": "Adult flight night at House of Air",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "venue": "House of Air, 926 Mason St, Presidio",
-      "neighborhood": "Presidio",
-      "tags": [
-        "active"
-      ],
-      "cost": 20,
-      "cost_notes": "$20/hour, grip socks required, 18+",
-      "description": "Trampolines and dodgeball for grown-ups.",
-      "url": "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-67/"
-    },
-    {
-      "title": "Bachata Thursdays at Cigar Bar",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "venue": "Cigar Bar & Grill, 850 Montgomery St",
-      "neighborhood": "North Beach",
-      "tags": [
-        "dance"
-      ],
-      "cost": 10,
-      "cost_notes": "$8 advance, $10 door, 21+. Confirm with the venue",
-      "description": "A mixed-level bachata lesson at 7 (beginners welcome, no partner needed), then social dancing until 11.",
-      "url": "https://www.cigarbarandgrill.com/"
-    },
-    {
-      "title": "Jules Broussard",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "venue": "Keys Jazz Bistro, 498 Broadway",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 35,
-      "cost_notes": "$35",
-      "description": "A seated jazz set at a North Beach supper club.",
-      "url": "https://offbeatsf.com/event/jules-broussard-3/2026-12-03/"
-    },
-    {
-      "title": "Shangô Beat",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "venue": "Amelie, 1754 Polk St",
-      "neighborhood": "Russian Hill",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Live music at a Polk St wine bar.",
-      "url": "https://offbeatsf.com/event/shango-beats/2026-12-03/"
-    },
-    {
-      "title": "The Fault Line Trio with Jay Sanders",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "venue": "Black Cat Jazz Supper Club, 400 Eddy St",
-      "neighborhood": "Tenderloin",
-      "tags": [
-        "music"
-      ],
-      "cost": 20,
-      "cost_notes": "$20",
-      "description": "Jazz at a Tenderloin supper club.",
-      "url": "https://offbeatsf.com/event/the-fault-line-trio-with-jay-sanders/2026-12-03/"
-    },
-    {
-      "title": "Trans Sangha Buddha Night",
-      "date": "2026-12-03",
-      "time": "19:00",
-      "venue": "SF Zen Center, 300 Page St, zendo",
-      "neighborhood": "Hayes Valley",
-      "tags": [
-        "awe"
-      ],
-      "cost": 0,
-      "cost_notes": "Donation welcome",
-      "description": "A silent meditation group by and for trans people. Newcomers welcome.",
-      "url": "https://www.sfzc.org/event/trans-sangha-buddha-night-silent-meditation-cc/2026-12-03/"
-    },
-    {
-      "title": "DD214 Comedy",
-      "date": "2026-12-03",
-      "time": "19:30",
-      "venue": "Cobb's Comedy Club, 915 Columbus Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "comedy"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Veteran comics, presented by Chalee Jr.",
-      "url": "https://www.ticketmaster.com/event/1C0065044887C200"
-    },
-    {
-      "title": "HellaFunny Thursday Comedy Night",
-      "date": "2026-12-03",
-      "time": "19:30",
-      "venue": "The Function, 1414 Market St",
-      "neighborhood": "Civic Center",
-      "tags": [
-        "comedy"
-      ],
-      "cost": 0,
-      "cost_notes": "Free with RSVP, two-drink minimum",
-      "description": "A weekly free stand-up night at a small club with an upstairs lounge.",
-      "url": "https://sf.funcheap.com/free-hellafunny-thursday-comedy-night-downtown-sf-24/"
-    },
-    {
-      "title": "Dirty Works jazz jam & burlesque",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "venue": "Paris 75, 515 Broadway",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A jazz jam with a burlesque set from Raya Rose.",
-      "url": "https://offbeatsf.com/event/dirty-works-jazz-jam-4/2026-12-03/"
-    },
-    {
-      "title": "Greg Fitzsimmons",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "venue": "Punch Line, 444 Battery St",
-      "neighborhood": "Financial District",
-      "tags": [
-        "comedy"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Through Sat, with late shows Fri and Sat.",
-      "url": "https://www.ticketmaster.com/event/1C006503E154993C"
-    },
-    {
-      "title": "Katy Stephan",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "venue": "Comstock Saloon, 155 Columbus Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Torch songs and swing standards.",
-      "url": "https://offbeatsf.com/event/katy-stephan/2026-12-03/"
-    },
-    {
-      "title": "MEEK",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "venue": "The Independent, 628 Divisadero St",
-      "neighborhood": "NoPa",
-      "tags": [
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "With The Blushes.",
-      "url": "https://www.theindependentsf.com/tm-event/meek/"
-    },
-    {
-      "title": "Rotating Bands at the Lion's Den",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "venue": "Lion's Den, 57 Wentworth Pl",
-      "neighborhood": "Chinatown",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-03/"
-    },
-    {
-      "title": "Sandra Bernhard: Caught Off Guard",
-      "date": "2026-12-03",
-      "time": "20:00",
-      "venue": "Castro Theatre, 429 Castro St",
-      "neighborhood": "Castro",
-      "tags": [
-        "comedy"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing",
-      "description": "Sandra Bernhard's music-and-monologue show.",
-      "url": "https://thecastro.com/events/sandra-bernhard-261203"
-    },
-    {
-      "title": "Hazzard's Cure",
-      "date": "2026-12-03",
-      "time": "20:30",
-      "venue": "Bottom of the Hill, 1233 17th St",
-      "neighborhood": "Potrero Hill",
-      "tags": [
-        "music"
-      ],
-      "cost": 15,
-      "cost_notes": "$15",
-      "description": "Doom and stoner metal.",
-      "url": "http://www.bottomofthehill.com/20261203.html"
-    },
-    {
-      "title": "16th & Mission open mic (without a mic)",
-      "date": "2026-12-03",
-      "time": "21:00",
-      "venue": "16th & Mission",
-      "neighborhood": "Mission",
-      "tags": [
-        "meet"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A weekly open mic at the plaza. Sign up and perform, or just be the audience.",
-      "url": "https://sf.funcheap.com/16th-mission-open-mic-w-out-a-mic-267/"
-    },
-    {
-      "title": "Emancipator",
-      "date": "2026-12-03",
-      "time": "21:00",
-      "venue": "Rickshaw Stop, 155 Fell St",
-      "neighborhood": "Hayes Valley",
-      "tags": [
-        "music"
-      ],
-      "cost": 30,
-      "cost_notes": "$30",
-      "description": "Downtempo electronic with Shrimpnose and Lapa.",
-      "url": "https://wl.eventim.us/event/emancipator/700476"
-    },
-    {
-      "title": "Function 500 with Pulse Finder",
-      "date": "2026-12-03",
-      "time": "21:00",
-      "venue": "Public Works, 161 Erie St",
-      "neighborhood": "Mission",
-      "tags": [
-        "dance",
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing. 21+",
-      "description": "Local 500 and Public Works' dance night.",
-      "url": "https://www.tixr.com/groups/publicsf/events/local-500-public-works-present-function-500-w-pulse-finder-215299"
-    },
-    {
-      "title": "Johnny Z and the Camaros",
-      "date": "2026-12-03",
-      "time": "21:00",
-      "venue": "Tupelo, 1337 Grant Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Rock, soul, blues, and country covers.",
-      "url": "https://offbeatsf.com/event/johnny-z-and-the-camaros/2026-12-03/"
-    },
-    {
-      "title": "Sheldon Alexander Funk Jam",
-      "date": "2026-12-03",
-      "time": "21:00",
-      "venue": "Boom Boom Room, 1601 Fillmore St",
-      "neighborhood": "Western Addition",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A late funk jam at a Fillmore club.",
-      "url": "https://offbeatsf.com/event/sheldon-alexander/2026-12-03/"
-    },
-    {
-      "title": "Eugene Huggins",
-      "date": "2026-12-03",
-      "time": "21:30",
-      "venue": "The Saloon, 1232 Grant Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Blues and roots at the oldest bar in the city.",
-      "url": "https://offbeatsf.com/event/eugene-huggins-2/2026-12-03/"
-    },
-    {
-      "title": "Jason Movrich & Friends",
-      "date": "2026-12-03",
-      "time": "21:30",
-      "venue": "Local Edition, 691 Market St",
-      "neighborhood": "Financial District",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Live music in a basement bar on Market.",
-      "url": "https://offbeatsf.com/event/jason-movrich-friends/2026-12-03/"
-    },
-    {
-      "title": "Tycho (DJ set) + New Nostalgia",
-      "date": "2026-12-03",
-      "time": "22:00",
-      "venue": "1015 Folsom, 1015 Folsom St",
-      "neighborhood": "SoMa",
-      "tags": [
-        "dance",
-        "music"
-      ],
-      "cost": null,
-      "cost_notes": "Tickets, see listing. 21+",
-      "description": "Tycho behind the decks.",
-      "url": "https://1015.com/events/tyhco-dj-set-14e2a457-fd3/"
-    },
     {
       "title": "Japanese Tea Garden free hour",
       "date": "2026-12-04",
@@ -1831,6 +228,20 @@
       "url": "https://www.ruedaconritmo.com/all-classes"
     },
     {
+      "title": "The Cottontails",
+      "date": "2026-12-04",
+      "time": "18:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 10,
+      "cost_notes": "$10",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/the-cottontails-2/2026-12-04/"
+    },
+    {
       "title": "Vince Lateano Trio",
       "date": "2026-12-04",
       "time": "18:00",
@@ -1859,6 +270,20 @@
       "url": "https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-showcase-7p-9p-84/"
     },
     {
+      "title": "Eamonn Flynn",
+      "date": "2026-12-04",
+      "time": "19:00",
+      "venue": "Redwood Room, 495 Geary St",
+      "neighborhood": "Union Square",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Live music in the Clift hotel's redwood-paneled bar.",
+      "url": "https://offbeatsf.com/event/eamonn-flynn/2026-12-04/"
+    },
+    {
       "title": "Ghost Ship Symphony",
       "date": "2026-12-04",
       "time": "19:00",
@@ -1885,20 +310,6 @@
       "cost_notes": "Free with RSVP, 21+",
       "description": "A fast-paced showcase of Bay Area comics in a small downtown club.",
       "url": "https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-35/"
-    },
-    {
-      "title": "Jessica Loos poetry & music series",
-      "date": "2026-12-04",
-      "time": "19:00",
-      "venue": "Macchiarini Creative Design, 1544 Grant Ave",
-      "neighborhood": "North Beach",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Poetry and music during First Fridays. At 9pm the poets walk up to Coit Tower.",
-      "url": "https://offbeatsf.com/event/jessica-loos-poetry-music-series-2/2026-12-04/"
     },
     {
       "title": "Kyle Kinane",
@@ -2002,6 +413,20 @@
       "url": "https://www.sfsymphony.org/holiday"
     },
     {
+      "title": "OG Rhythm & Blues",
+      "date": "2026-12-04",
+      "time": "19:30",
+      "venue": "Sheba Piano Lounge, 1419 Fillmore St",
+      "neighborhood": "Fillmore",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Jazz at an Ethiopian piano lounge in the Fillmore.",
+      "url": "https://offbeatsf.com/event/og-rhythm-blues/2026-12-04/"
+    },
+    {
       "title": "Dance Fridays at Space 550",
       "date": "2026-12-04",
       "time": "19:45",
@@ -2069,7 +494,7 @@
       "cost": 0,
       "cost_notes": "Free",
       "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-04/"
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-04/"
     },
     {
       "title": "SF Bike Party (First Fridays)",
@@ -2129,6 +554,20 @@
       "url": "https://offbeatsf.com/event/victor-littles-big-hit/2026-12-04/"
     },
     {
+      "title": "Lavay Smith, Howard Wiley & Chris Siebert",
+      "date": "2026-12-04",
+      "time": "20:30",
+      "venue": "Royal Cuckoo Organ Lounge, 3202 Mission St",
+      "neighborhood": "Bernal Heights",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Blues and jazz vocals with sax and Hammond organ.",
+      "url": "https://offbeatsf.com/event/lavay-smith-howard-wiley-chris-siebert/2026-12-04/"
+    },
+    {
       "title": "Agape Soul",
       "date": "2026-12-04",
       "time": "21:00",
@@ -2156,6 +595,20 @@
       "cost_notes": "Tickets, see listing. 21+",
       "description": "A full-night progressive house set.",
       "url": "https://www.tixr.com/groups/publicsf/events/guy-j-open-to-close-presented-by-public-works-safra-konnekted-set-198338"
+    },
+    {
+      "title": "Huney Knuckles!",
+      "date": "2026-12-04",
+      "time": "21:00",
+      "venue": "Mr. Tipple's, 39 Fell St",
+      "neighborhood": "Civic Center",
+      "tags": [
+        "music"
+      ],
+      "cost": 15,
+      "cost_notes": "$15",
+      "description": "A jazz and funk set at a Civic Center jazz bar.",
+      "url": "https://offbeatsf.com/event/huney-knuckles/2026-12-04/"
     },
     {
       "title": "Niko Rubio",
@@ -2779,6 +1232,20 @@
       "url": "https://www.salsavida.com/event/sf-bay-area/san-francisco/salsa-saturdays-at-cigar-bar/"
     },
     {
+      "title": "Charles Unger Experience",
+      "date": "2026-12-05",
+      "time": "19:30",
+      "venue": "Sheba Piano Lounge, 1419 Fillmore St",
+      "neighborhood": "Fillmore",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Jazz at an Ethiopian piano lounge in the Fillmore.",
+      "url": "https://offbeatsf.com/event/charles-unger-experience-3/2026-12-05/"
+    },
+    {
       "title": "Handel's Messiah",
       "date": "2026-12-05",
       "time": "19:30",
@@ -2861,7 +1328,7 @@
       "cost": 0,
       "cost_notes": "Free",
       "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-05/"
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-05/"
     },
     {
       "title": "it's murph",
@@ -3317,6 +1784,20 @@
       "url": "https://sfpl.org/events/2026/12/06/social-recipe-and-cookie-swap"
     },
     {
+      "title": "Sheldon Alexander",
+      "date": "2026-12-06",
+      "time": "15:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 5,
+      "cost_notes": "$5",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/sheldon-alexander-2/2026-12-06/"
+    },
+    {
       "title": "Speed friending",
       "date": "2026-12-06",
       "time": "15:00",
@@ -3515,20 +1996,6 @@
       "url": "https://offbeatsf.com/event/twango-sf/2026-12-06/"
     },
     {
-      "title": "Night School",
-      "date": "2026-12-06",
-      "time": "18:30",
-      "venue": "The Deluxe, 1511 Haight St",
-      "neighborhood": "Haight-Ashbury",
-      "tags": [
-        "music"
-      ],
-      "cost": 10,
-      "cost_notes": "$10",
-      "description": "An all-improvised session with guitarist Torré Aledia.",
-      "url": "https://offbeatsf.com/event/night-school/2026-12-06/"
-    },
-    {
       "title": "Circle Jerks x Repo Man",
       "date": "2026-12-06",
       "time": "19:00",
@@ -3542,6 +2009,20 @@
       "cost_notes": "Sold out",
       "description": "A Repo Man screening plus the punk band live.",
       "url": "https://thecastro.com/events/circle-jerks-x-repo-man-261206"
+    },
+    {
+      "title": "Eric Markowitz with Jeffrey Burr",
+      "date": "2026-12-06",
+      "time": "19:00",
+      "venue": "Hi-Lo Club, 1423 Polk St",
+      "neighborhood": "Polk Gulch",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Live music at a Polk St cocktail bar.",
+      "url": "https://offbeatsf.com/event/eric-markowitz-with-jeffrey-burr/2026-12-06/"
     },
     {
       "title": "Free Sunday Comedy Night",
@@ -3711,20 +2192,6 @@
       "cost_notes": "Tickets, see listing",
       "description": "The comedian and podcaster's holiday show.",
       "url": "https://www.ticketmaster.com/matt-rogers-this-time-its-really-san-francisco-california-12-06-2026/event/1C00651BAC2F7CD1"
-    },
-    {
-      "title": "Rotating Bands at the Lion's Den",
-      "date": "2026-12-06",
-      "time": "20:00",
-      "venue": "Lion's Den, 57 Wentworth Pl",
-      "neighborhood": "Chinatown",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-06/"
     },
     {
       "title": "Squirrel Nut Zippers: Christmas Caravan",
@@ -4079,20 +2546,6 @@
       "url": "https://offbeatsf.com/event/dirty-works-jazz-jam-2/2026-12-07/"
     },
     {
-      "title": "Le Jazz Hot Quartet",
-      "date": "2026-12-07",
-      "time": "20:00",
-      "venue": "Local Edition, 691 Market St",
-      "neighborhood": "Financial District",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Hot Club–style acoustic swing in the Django and Grappelli tradition.",
-      "url": "https://offbeatsf.com/event/le-jazz-hot-quartet-3/2026-12-07/"
-    },
-    {
       "title": "Mirthquake Monday comedy",
       "date": "2026-12-07",
       "time": "20:00",
@@ -4401,20 +2854,6 @@
       "cost_notes": "Donation welcome",
       "description": "A weekly Zen meditation and discussion group for younger practitioners.",
       "url": "https://www.sfzc.org/event/young-urban-zen/2026-12-08/"
-    },
-    {
-      "title": "Gaucho Jazz",
-      "date": "2026-12-08",
-      "time": "19:30",
-      "venue": "DecoDance Bar, 1160 Polk St",
-      "neighborhood": "Lower Nob Hill",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Hot-club gypsy jazz and swing with guitars, bass, and horns.",
-      "url": "https://offbeatsf.com/event/gaucho-jazz-2/2026-12-08/"
     },
     {
       "title": "Hal Bigler Band",
@@ -4811,6 +3250,20 @@
       "url": "https://gracecathedral.org/calendar-events/the-vine-in-person/2026-12-09/"
     },
     {
+      "title": "Gaucho",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 10,
+      "cost_notes": "$10",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/gaucho-3/2026-12-09/"
+    },
+    {
       "title": "Pamela Rose & Wayne De La Cruz: Hammond Organ Party!",
       "date": "2026-12-09",
       "time": "19:00",
@@ -4837,6 +3290,20 @@
       "cost_notes": "$10–$20 suggested",
       "description": "Meditation and a talk in the autumn series on the Buddha. Newcomers welcome.",
       "url": "https://sfbuddhistcenter.org/wednesday-sangha-nights-practicing-in-community/"
+    },
+    {
+      "title": "Sam Peoples",
+      "date": "2026-12-09",
+      "time": "19:00",
+      "venue": "Sheba Piano Lounge, 1419 Fillmore St",
+      "neighborhood": "Fillmore",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Jazz at an Ethiopian piano lounge in the Fillmore.",
+      "url": "https://offbeatsf.com/event/sam-peoples/2026-12-09/"
     },
     {
       "title": "The Laugh Boat",
@@ -4976,7 +3443,7 @@
       "cost": 0,
       "cost_notes": "Free",
       "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-09/"
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-09/"
     },
     {
       "title": "Live salsa at Blondie's",
@@ -5416,20 +3883,6 @@
       "url": "https://www.cigarbarandgrill.com/"
     },
     {
-      "title": "High Water Line",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "venue": "The Deluxe, 1511 Haight St",
-      "neighborhood": "Haight-Ashbury",
-      "tags": [
-        "music"
-      ],
-      "cost": 5,
-      "cost_notes": "$5 cover",
-      "description": "West Coast bluegrass.",
-      "url": "https://offbeatsf.com/event/high-water-line/2026-12-10/"
-    },
-    {
       "title": "Jeffrey Keller",
       "date": "2026-12-10",
       "time": "19:00",
@@ -5442,6 +3895,20 @@
       "cost_notes": "Tickets, see listing",
       "description": "Stand-up.",
       "url": "https://www.ticketmaster.com/event/1C00647276314D13"
+    },
+    {
+      "title": "Sharman Duran",
+      "date": "2026-12-10",
+      "time": "19:00",
+      "venue": "Sheba Piano Lounge, 1419 Fillmore St",
+      "neighborhood": "Fillmore",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Jazz at an Ethiopian piano lounge in the Fillmore.",
+      "url": "https://offbeatsf.com/event/sharman-duran/2026-12-10/"
     },
     {
       "title": "Silent Skate: silent disco on ice",
@@ -5582,7 +4049,7 @@
       "cost": 0,
       "cost_notes": "Free",
       "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-10/"
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-10/"
     },
     {
       "title": "Oliver Hazard",
@@ -5667,6 +4134,20 @@
       "cost_notes": "Free",
       "description": "Blues and roots at the oldest bar in the city.",
       "url": "https://offbeatsf.com/event/cathy-lemons/2026-12-10/"
+    },
+    {
+      "title": "Night School",
+      "date": "2026-12-10",
+      "time": "21:30",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 10,
+      "cost_notes": "$10",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/night-school/2026-12-10/"
     },
     {
       "title": "A Drag Queen Christmas",
@@ -5839,6 +4320,20 @@
       "url": "https://offbeatsf.com/event/tori-roze-and-johnny-alexander/2026-12-11/"
     },
     {
+      "title": "Emmett Van Leer Trio",
+      "date": "2026-12-11",
+      "time": "18:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 10,
+      "cost_notes": "$10",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/emmett-van-leer-trio-2/2026-12-11/"
+    },
+    {
       "title": "Hipsteria",
       "date": "2026-12-11",
       "time": "18:00",
@@ -5952,6 +4447,20 @@
       "url": "https://www.salsavida.com/event/sf-bay-area/san-francisco/salsa-fridays-at-cigar-bar/"
     },
     {
+      "title": "Charles Unger Experience",
+      "date": "2026-12-11",
+      "time": "19:30",
+      "venue": "Sheba Piano Lounge, 1419 Fillmore St",
+      "neighborhood": "Fillmore",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Jazz at an Ethiopian piano lounge in the Fillmore.",
+      "url": "https://offbeatsf.com/event/charles-unger-experience-3/2026-12-11/"
+    },
+    {
       "title": "Dana Gould",
       "date": "2026-12-11",
       "time": "19:30",
@@ -6062,7 +4571,7 @@
       "cost": 0,
       "cost_notes": "Free",
       "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-11/"
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-11/"
     },
     {
       "title": "Lucius: A History Worth Repeating",
@@ -6651,20 +5160,6 @@
       "url": "https://roxie.com/film/the-friends-house-is-here/"
     },
     {
-      "title": "Ghost Town Messengers jazz trio",
-      "date": "2026-12-12",
-      "time": "16:00",
-      "venue": "Casements Bar, 2351 Mission St",
-      "neighborhood": "Mission",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "A jazz trio in a Mission bar.",
-      "url": "https://offbeatsf.com/event/ghost-town-messengers-jazz-trio/2026-12-12/"
-    },
-    {
       "title": "Mari Mack & Livin' Like Kings",
       "date": "2026-12-12",
       "time": "16:00",
@@ -6719,6 +5214,20 @@
       "cost_notes": "Free",
       "description": "Acoustic happy-hour music.",
       "url": "https://offbeatsf.com/event/sami-stevens-2/2026-12-12/"
+    },
+    {
+      "title": "Kazemde George Trio",
+      "date": "2026-12-12",
+      "time": "18:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 10,
+      "cost_notes": "$10",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/kazemde-george-trio/2026-12-12/"
     },
     {
       "title": "Six Roses",
@@ -6820,6 +5329,20 @@
       "url": "https://www.salsavida.com/event/sf-bay-area/san-francisco/salsa-saturdays-at-cigar-bar/"
     },
     {
+      "title": "Blues Rider",
+      "date": "2026-12-12",
+      "time": "19:30",
+      "venue": "Sheba Piano Lounge, 1419 Fillmore St",
+      "neighborhood": "Fillmore",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Jazz at an Ethiopian piano lounge in the Fillmore.",
+      "url": "https://offbeatsf.com/event/blues-rider/2026-12-12/"
+    },
+    {
       "title": "Flamenco, music of the Andes & Latin dance",
       "date": "2026-12-12",
       "time": "20:00",
@@ -6859,7 +5382,7 @@
       "cost": 0,
       "cost_notes": "Free",
       "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-12/"
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-12/"
     },
     {
       "title": "Puff Puff Laugh",
@@ -7305,6 +5828,20 @@
       "url": "https://gracecathedral.org/calendar-events/a-cathedral-christmas-2/2026-12-13/"
     },
     {
+      "title": "Le Jazu",
+      "date": "2026-12-13",
+      "time": "15:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 5,
+      "cost_notes": "$5",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/le-jazu/2026-12-13/"
+    },
+    {
       "title": "Seasonal greeting cards",
       "date": "2026-12-13",
       "time": "15:00",
@@ -7505,6 +6042,20 @@
       "url": "https://offbeatsf.com/event/twango-sf/2026-12-13/"
     },
     {
+      "title": "Eric Markowitz with Jeffrey Burr",
+      "date": "2026-12-13",
+      "time": "19:00",
+      "venue": "Hi-Lo Club, 1423 Polk St",
+      "neighborhood": "Polk Gulch",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Live music at a Polk St cocktail bar.",
+      "url": "https://offbeatsf.com/event/eric-markowitz-with-jeffrey-burr/2026-12-13/"
+    },
+    {
       "title": "Free Sunday Comedy Night",
       "date": "2026-12-13",
       "time": "19:00",
@@ -7630,20 +6181,6 @@
       "cost_notes": "Free",
       "description": "Classic blues and jazz vocals with Hammond organ.",
       "url": "https://offbeatsf.com/event/lavay-smith-chris-siebert-2/2026-12-13/"
-    },
-    {
-      "title": "Live music at the Lion's Den",
-      "date": "2026-12-13",
-      "time": "20:00",
-      "venue": "Lion's Den, 57 Wentworth Pl",
-      "neighborhood": "Chinatown",
-      "tags": [
-        "music"
-      ],
-      "cost": 0,
-      "cost_notes": "Free",
-      "description": "Rotating bands in a Chinatown lounge.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-13/"
     },
     {
       "title": "Magic School Busk Latin Collective",
@@ -8336,6 +6873,20 @@
       "url": "https://offbeatsf.com/event/the-west-coast-blues-revue-live-blues/2026-12-15/"
     },
     {
+      "title": "John Palowich",
+      "date": "2026-12-15",
+      "time": "19:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 5,
+      "cost_notes": "$5",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/john-palowich/2026-12-15/"
+    },
+    {
       "title": "Young Urban Zen",
       "date": "2026-12-15",
       "time": "19:15",
@@ -8846,6 +7397,20 @@
       "url": "https://offbeatsf.com/event/liberty-ellman/2026-12-16/"
     },
     {
+      "title": "Patrick Wolff",
+      "date": "2026-12-16",
+      "time": "19:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 5,
+      "cost_notes": "$5",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/patrick-wolff/2026-12-16/"
+    },
+    {
       "title": "SF Buddhist Center sangha night",
       "date": "2026-12-16",
       "time": "19:00",
@@ -9026,7 +7591,7 @@
       "cost": 0,
       "cost_notes": "Free",
       "description": "Rotating bands in a Chinatown bar.",
-      "url": "https://offbeatsf.com/event/live-music-at-the-lions-den-2-2/2026-12-16/"
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-16/"
     },
     {
       "title": "Live salsa at Blondie's",
@@ -9168,6 +7733,1197 @@
       "cost_notes": "Free",
       "description": "Late-night rock and blues.",
       "url": "https://offbeatsf.com/event/the-door-slammers/2026-12-16/"
+    },
+    {
+      "title": "Fatcake Club wildcard ride",
+      "date": "2026-12-17",
+      "time": "06:30",
+      "venue": "Conservatory of Flowers or Golden Gate Bridge (see ride call)",
+      "neighborhood": "Golden Gate Park",
+      "tags": [
+        "active"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "15–30 miles to a surprise bakery. The meeting spot is posted on Strava and Instagram the night before.",
+      "url": "https://www.fatcake.cc/rides"
+    },
+    {
+      "title": "Breath meditation with Don Narin",
+      "date": "2026-12-17",
+      "time": "11:00",
+      "venue": "Richmond Library, 351 9th Ave",
+      "neighborhood": "Inner Richmond",
+      "tags": [
+        "awe"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "A guided breathing and meditation session.",
+      "url": "https://sfpl.org/events/2026/12/17/workshop-breath-meditation-don-narin"
+    },
+    {
+      "title": "Shut Up and Write",
+      "date": "2026-12-17",
+      "time": "12:30",
+      "venue": "Glen Park Library, 2825 Diamond St",
+      "neighborhood": "Glen Park",
+      "tags": [
+        "make"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "Quiet, focused writing time with other writers.",
+      "url": "https://sfpl.org/events/2026/12/17/activity-shut-and-write"
+    },
+    {
+      "title": "Wild Goose qigong",
+      "date": "2026-12-17",
+      "time": "14:00",
+      "venue": "Presidio Library, 3150 Sacramento St",
+      "neighborhood": "Presidio Heights",
+      "tags": [
+        "awe"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "A flowing qigong form for balance and breath.",
+      "url": "https://sfpl.org/events/2026/12/17/activity-wild-goose-qigong"
+    },
+    {
+      "title": "G Riders",
+      "date": "2026-12-17",
+      "time": "16:00",
+      "venue": "The Saloon, 1232 Grant Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Blues and roots at the oldest bar in the city.",
+      "url": "https://offbeatsf.com/event/g-riders-9/2026-12-17/"
+    },
+    {
+      "title": "Making decorative gift boxes",
+      "date": "2026-12-17",
+      "time": "16:00",
+      "venue": "Excelsior Library, 4400 Mission St",
+      "neighborhood": "Excelsior",
+      "tags": [
+        "make"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "Fold and decorate gift boxes for the holidays.",
+      "url": "https://sfpl.org/events/2026/12/17/workshop-making-decorative-gift-boxes"
+    },
+    {
+      "title": "Guided meditations",
+      "date": "2026-12-17",
+      "time": "16:30",
+      "venue": "Bernal Heights Library, 500 Cortland Ave",
+      "neighborhood": "Bernal Heights",
+      "tags": [
+        "awe"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "Short guided meditations at 4:30 and 5.",
+      "url": "https://sfpl.org/events/2026/12/17/workshop-guided-meditations"
+    },
+    {
+      "title": "Austin Wazz of Analog Dog",
+      "date": "2026-12-17",
+      "time": "17:00",
+      "venue": "The Grove, 690 Mission St",
+      "neighborhood": "SoMa",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Acoustic happy-hour music.",
+      "url": "https://offbeatsf.com/event/austin-wazz-of-analog-dog/2026-12-17/"
+    },
+    {
+      "title": "Bat Show: Nocturnal Emissions & Holiday Havoc",
+      "date": "2026-12-17",
+      "time": "17:00",
+      "venue": "111 Minna Gallery, 111 Minna St",
+      "neighborhood": "SoMa",
+      "tags": [
+        "meet",
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "The fourth annual bat-themed group art show and holiday party.",
+      "url": "https://sf.funcheap.com/4th-annual-bat-show-2026-nocturnal-emissions-holiday-havoc-111-minna/"
+    },
+    {
+      "title": "Choral evensong",
+      "date": "2026-12-17",
+      "time": "17:30",
+      "venue": "Grace Cathedral, 1100 California St",
+      "neighborhood": "Nob Hill",
+      "tags": [
+        "awe"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "The Grace Cathedral Choir of Men sings a midweek evensong.",
+      "url": "https://gracecathedral.org/calendar-events/choral-evensong-in-person-and-livestream-6/2026-12-17/"
+    },
+    {
+      "title": "SF Buddhist Center intro to meditation",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "venue": "SF Buddhist Center, 37 Bartlett St",
+      "neighborhood": "Mission",
+      "tags": [
+        "awe"
+      ],
+      "cost": 0,
+      "cost_notes": "$10–$15 suggested",
+      "description": "A weekly drop-in introduction to meditation. No experience needed.",
+      "url": "https://sfbuddhistcenter.org/events/introduction-to-meditation/"
+    },
+    {
+      "title": "Viajó de la Música",
+      "date": "2026-12-17",
+      "time": "18:00",
+      "venue": "Scopo Divino, 2800 California St",
+      "neighborhood": "Lower Pacific Heights",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Latin jazz and boleros.",
+      "url": "https://offbeatsf.com/event/latin-jazz-with-viajo-de-la-musica-2/2026-12-17/"
+    },
+    {
+      "title": "82MAJOR",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "Great American Music Hall, 859 O'Farrell St",
+      "neighborhood": "Tenderloin",
+      "tags": [
+        "music"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "The K-pop group on tour.",
+      "url": "https://www.ticketweb.com/event/2026-82major-82club-out-great-american-music-hall-tickets/14355784"
+    },
+    {
+      "title": "Adult flight night at House of Air",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "House of Air, 926 Mason St, Presidio",
+      "neighborhood": "Presidio",
+      "tags": [
+        "active"
+      ],
+      "cost": 20,
+      "cost_notes": "$20/hour, grip socks required, 18+",
+      "description": "Trampolines and dodgeball for grown-ups.",
+      "url": "https://sf.funcheap.com/flight-club-adult-flight-night-for-ages-18-at-house-of-air-trampoline-park-sf-69/"
+    },
+    {
+      "title": "Bachata Thursdays at Cigar Bar",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "Cigar Bar & Grill, 850 Montgomery St",
+      "neighborhood": "North Beach",
+      "tags": [
+        "dance"
+      ],
+      "cost": 10,
+      "cost_notes": "$8 advance, $10 door, 21+. Confirm with the venue",
+      "description": "A mixed-level bachata lesson at 7 (beginners welcome, no partner needed), then social dancing until 11.",
+      "url": "https://www.cigarbarandgrill.com/"
+    },
+    {
+      "title": "Ian Alexander Ratzer",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "Sheba Piano Lounge, 1419 Fillmore St",
+      "neighborhood": "Fillmore",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Jazz at an Ethiopian piano lounge in the Fillmore.",
+      "url": "https://offbeatsf.com/event/ian-alexander-ratzer-2/2026-12-17/"
+    },
+    {
+      "title": "Nick Rossi",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 10,
+      "cost_notes": "$10",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/nick-rossi/2026-12-17/"
+    },
+    {
+      "title": "Trans Sangha BIPOC night",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "venue": "SF Zen Center, 300 Page St",
+      "neighborhood": "Hayes Valley",
+      "tags": [
+        "awe"
+      ],
+      "cost": 0,
+      "cost_notes": "Donation welcome",
+      "description": "Meditation and community for trans and nonbinary BIPOC practitioners.",
+      "url": "https://www.sfzc.org/event/trans-sangha-bipoc-night-cc/2026-12-17/"
+    },
+    {
+      "title": "Cobb's secret guest list: Ha Ha Holiday Allstars",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "venue": "Cobb's Comedy Club, 915 Columbus Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP, two-drink minimum, 18+",
+      "description": "A holiday lineup of local comics; arrive 30 minutes early.",
+      "url": "https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-ha-ha-holiday-allstars/"
+    },
+    {
+      "title": "Emily Catalano",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "venue": "Punch Line, 444 Battery St",
+      "neighborhood": "Financial District",
+      "tags": [
+        "comedy"
+      ],
+      "cost": null,
+      "cost_notes": "Sold out",
+      "description": "Stand-up from the touring comic.",
+      "url": "https://www.ticketmaster.com/emily-catalano-sold-out-san-francisco-california-12-17-2026/event/1C0064E6CF631DBF"
+    },
+    {
+      "title": "Guajirón",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "venue": "Muddy Waters, 521 Valencia Street",
+      "neighborhood": "Mission",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Cuban son and jazz at a Valencia St café.",
+      "url": "https://offbeatsf.com/event/muddys-cuban-son-jazz/2026-12-17/"
+    },
+    {
+      "title": "HellaFunny Thursday Comedy Night",
+      "date": "2026-12-17",
+      "time": "19:30",
+      "venue": "The Function, 1414 Market St",
+      "neighborhood": "Civic Center",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP, two-drink minimum",
+      "description": "A weekly stand-up showcase.",
+      "url": "https://sf.funcheap.com/free-hellafunny-thursday-comedy-night-downtown-sf-26/"
+    },
+    {
+      "title": "Champagne Cabaret circus Christmas show",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "Great Star Theater, 636 Jackson St",
+      "neighborhood": "Chinatown",
+      "tags": [
+        "theatre"
+      ],
+      "cost": 20,
+      "cost_notes": "$20",
+      "description": "A naughty holiday circus and cabaret.",
+      "url": "https://sf.funcheap.com/champagne-cabaret-holiday-party-a-wild-naughty-circus-christmas-show-sf/"
+    },
+    {
+      "title": "Christopher Owens",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "Bottom of the Hill, 1233 17th St",
+      "neighborhood": "Potrero Hill",
+      "tags": [
+        "music"
+      ],
+      "cost": 30,
+      "cost_notes": "$30, sold out, all ages",
+      "description": "The former Girls frontman, with Trinity Ace and Poor Image.",
+      "url": "https://www.bottomofthehill.com/20261217.html"
+    },
+    {
+      "title": "Dirty Works Jazz Jam",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "Paris 75, 515 Broadway",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "A drop-in jazz jam.",
+      "url": "https://offbeatsf.com/event/dirty-works-jazz-jam-6/2026-12-17/"
+    },
+    {
+      "title": "Katy Stephan",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "Comstock Saloon, 155 Columbus Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Torch songs and swing standards.",
+      "url": "https://offbeatsf.com/event/katy-stephan/2026-12-17/"
+    },
+    {
+      "title": "Rotating bands at The Lion's Den",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "Lion's Den, 57 Wentworth Pl",
+      "neighborhood": "Chinatown",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Rotating bands in a Chinatown bar.",
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-17/"
+    },
+    {
+      "title": "Starcrawler",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "Rickshaw Stop, 155 Fell St",
+      "neighborhood": "Hayes Valley",
+      "tags": [
+        "music"
+      ],
+      "cost": 22,
+      "cost_notes": "$22–26, all ages",
+      "description": "Glam-punk with STARZDUST and Tess & The Details.",
+      "url": "https://wl.eventim.us/event/starcrawler/709372"
+    },
+    {
+      "title": "The Polish Ambassador",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "venue": "The Independent, 628 Divisadero St",
+      "neighborhood": "NoPa",
+      "tags": [
+        "music",
+        "dance"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Electronic dance music, with Elysian Moon.",
+      "url": "https://www.theindependentsf.com/tm-event/the-polish-ambassador-2/"
+    },
+    {
+      "title": "16th & Mission open mic (without a mic)",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "venue": "16th & Mission",
+      "neighborhood": "Mission",
+      "tags": [
+        "meet",
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "An outdoor open mic on the plaza; bring a song, poem, or bit.",
+      "url": "https://sf.funcheap.com/16th-mission-open-mic-w-out-a-mic-269/"
+    },
+    {
+      "title": "Ella Dair Trio",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "venue": "Stookey's Blue Room, 891 Bush St",
+      "neighborhood": "Lower Nob Hill",
+      "tags": [
+        "music"
+      ],
+      "cost": 20,
+      "cost_notes": "$20",
+      "description": "Jazz at a Lower Nob Hill supper club.",
+      "url": "https://offbeatsf.com/event/ella-dair-trio/2026-12-17/"
+    },
+    {
+      "title": "Inner Circle dance party",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "venue": "White Rabbit, 3138 Fillmore St",
+      "neighborhood": "Marina",
+      "tags": [
+        "dance",
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP",
+      "description": "A weekly DJ dance party.",
+      "url": "https://sf.funcheap.com/every-thursday-inner-circle-dance-party-at-white-rabbit-sf-101/"
+    },
+    {
+      "title": "Victoria Monét",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "venue": "Bill Graham Civic Auditorium, 99 Grove St",
+      "neighborhood": "Civic Center",
+      "tags": [
+        "music"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "The R&B singer on her Frequency of Love Tour.",
+      "url": "https://billgrahamcivic.com/events/victoria-monet-261217"
+    },
+    {
+      "title": "Chris Cobb",
+      "date": "2026-12-17",
+      "time": "21:30",
+      "venue": "The Saloon, 1232 Grant Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Blues and roots at the oldest bar in the city.",
+      "url": "https://offbeatsf.com/event/chris-cobb/2026-12-17/"
+    },
+    {
+      "title": "Japanese Tea Garden free hour",
+      "date": "2026-12-18",
+      "time": "09:00",
+      "venue": "Japanese Tea Garden, Golden Gate Park",
+      "neighborhood": "Golden Gate Park",
+      "tags": [
+        "awe"
+      ],
+      "cost": 0,
+      "cost_notes": "Free 9–10 AM",
+      "description": "Wander the tea garden for free before the gates start charging.",
+      "url": "https://sf.funcheap.com/japanese-tea-gardens-free-admission-hour-golden-gate-park-473/"
+    },
+    {
+      "title": "North Beach walking tour",
+      "date": "2026-12-18",
+      "time": "10:30",
+      "venue": "North Beach Library, 850 Columbus Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "A neighborhood history walk through North Beach.",
+      "url": "https://sfpl.org/events/2026/12/18/activity-north-beach-walking-tour"
+    },
+    {
+      "title": "Iris folding greeting cards",
+      "date": "2026-12-18",
+      "time": "14:00",
+      "venue": "Ortega Library, 3223 Ortega St",
+      "neighborhood": "Outer Sunset",
+      "tags": [
+        "make"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "Make a holiday card with the iris folding paper technique.",
+      "url": "https://sfpl.org/events/2026/12/18/workshop-iris-folding-style-greeting-card"
+    },
+    {
+      "title": "Knitting circle",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "venue": "Anza Library, 550 37th Ave",
+      "neighborhood": "Outer Richmond",
+      "tags": [
+        "make",
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "Bring a project and knit with neighbors.",
+      "url": "https://sfpl.org/events/2026/12/18/activity-knitting-circle"
+    },
+    {
+      "title": "Short Stack book club",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "venue": "Noe Valley Library, 451 Jersey St",
+      "neighborhood": "Noe Valley",
+      "tags": [
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "A book club for short reads.",
+      "url": "https://sfpl.org/events/2026/12/18/book-club-short-stack-book-club"
+    },
+    {
+      "title": "Excelsior walking club",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "venue": "Excelsior Library, 4400 Mission St",
+      "neighborhood": "Excelsior",
+      "tags": [
+        "active",
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, library program",
+      "description": "A friendly neighborhood walk from the library.",
+      "url": "https://sfpl.org/events/2026/12/18/activity-excelsior-walking-club"
+    },
+    {
+      "title": "High Water Blues",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "venue": "The Saloon, 1232 Grant Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Blues and roots at the oldest bar in the city.",
+      "url": "https://offbeatsf.com/event/high-water-blues-2-2/2026-12-18/"
+    },
+    {
+      "title": "Twango",
+      "date": "2026-12-18",
+      "time": "16:00",
+      "venue": "Pier 23 Cafe, 23 The Embarcadero",
+      "neighborhood": "Embarcadero",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Acoustic vintage jazz in the Django Reinhardt vein, by the water.",
+      "url": "https://offbeatsf.com/event/twango/2026-12-18/"
+    },
+    {
+      "title": "Adam Spry",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "venue": "The Grove, 690 Mission St",
+      "neighborhood": "SoMa",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Acoustic happy-hour music.",
+      "url": "https://offbeatsf.com/event/adam-spry/2026-12-18/"
+    },
+    {
+      "title": "Fort Mason holiday night market",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "venue": "Fort Mason Center, 2 Marina Blvd",
+      "neighborhood": "Marina",
+      "tags": [
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "Free entry, food and drink for purchase",
+      "description": "More than 90 food and craft vendors on the waterfront.",
+      "url": "https://sf.funcheap.com/off-the-grid-fort-mason-holidays-night-market-december/"
+    },
+    {
+      "title": "Katy Stephan",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "venue": "Comstock Saloon, 155 Columbus Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Piano-led jazz and art-pop by candlelight.",
+      "url": "https://offbeatsf.com/event/kathy-stephan-2/2026-12-18/"
+    },
+    {
+      "title": "Magic School Busk",
+      "date": "2026-12-18",
+      "time": "17:00",
+      "venue": "Red Window, 500 Columbus Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "A busking collective playing on the sidewalk in front of the Red Window.",
+      "url": "https://offbeatsf.com/event/magic-school-busk-2/2026-12-18/"
+    },
+    {
+      "title": "Whenever You're Ready",
+      "date": "2026-12-18",
+      "time": "17:30",
+      "venue": "Potrero Stage, 1695 18th St",
+      "neighborhood": "Potrero Hill",
+      "tags": [
+        "theatre",
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free, donation encouraged ($10–30)",
+      "description": "A one-woman dark comedy.",
+      "url": "https://sf.funcheap.com/ready-free-onewoman-dark-comedy-potrero-stage/"
+    },
+    {
+      "title": "Belles and Beaus holigay party",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "venue": "SF LGBT Center, 1800 Market St",
+      "neighborhood": "Castro",
+      "tags": [
+        "meet"
+      ],
+      "cost": 10,
+      "cost_notes": "Sliding scale from $10",
+      "description": "A holiday party at the LGBT Center.",
+      "url": "https://sf.funcheap.com/belles-beaus-sf-lgbt-center-holigay-party/"
+    },
+    {
+      "title": "Hipsteria",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "venue": "Etcetera Wine Bar, 795 Valencia St",
+      "neighborhood": "Mission",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Jazz, soul, and party-band standards.",
+      "url": "https://offbeatsf.com/event/hipsteria-2/2026-12-18/"
+    },
+    {
+      "title": "Jacknife",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "venue": "The Deluxe, 1511 Haight St",
+      "neighborhood": "Haight-Ashbury",
+      "tags": [
+        "music"
+      ],
+      "cost": 10,
+      "cost_notes": "$10",
+      "description": "Live music in a vintage Haight bar.",
+      "url": "https://offbeatsf.com/event/jack-knife/2026-12-18/"
+    },
+    {
+      "title": "Rueda con Ritmo Cuban salsa & rueda",
+      "date": "2026-12-18",
+      "time": "18:00",
+      "venue": "MNC, 362 Capp St",
+      "neighborhood": "Mission",
+      "tags": [
+        "dance"
+      ],
+      "cost": 10,
+      "cost_notes": "$10–20 sliding scale",
+      "description": "Cuban salsa and rueda classes at 6 and 7:15 for all levels, then open dancing from 8:15.",
+      "url": "https://www.ruedaconritmo.com/all-classes"
+    },
+    {
+      "title": "Unsilent Night boombox parade (Mission)",
+      "date": "2026-12-18",
+      "time": "18:30",
+      "venue": "Mission Dolores Park, Dolores & 19th St",
+      "neighborhood": "Mission",
+      "tags": [
+        "music",
+        "meet",
+        "awe"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "The 24th Mission edition of Phil Kline's participatory boombox piece: carry one of four tracks through the streets.",
+      "url": "https://sf.funcheap.com/unsilent-night-sf-mission/"
+    },
+    {
+      "title": "Bookstore comedy night",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Adobe Books, 3130 24th St",
+      "neighborhood": "Mission",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP",
+      "description": "Bay Area comics in a used bookstore.",
+      "url": "https://sf.funcheap.com/free-bookstore-comedy-night-bay-area-comics-adobe-books/"
+    },
+    {
+      "title": "Crazy Funny Asians comedy showcase",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Secret SF venue (address sent after RSVP)",
+      "neighborhood": "San Francisco",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP ($5–10 donation welcome)",
+      "description": "Asian American stand-up at 7 and 9.",
+      "url": "https://sf.funcheap.com/sfs-hellasecret-crazy-funny-asians-friday-night-comedy-showcase-7p-9p-86/"
+    },
+    {
+      "title": "Emily Catalano",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Punch Line, 444 Battery St",
+      "neighborhood": "Financial District",
+      "tags": [
+        "comedy"
+      ],
+      "cost": null,
+      "cost_notes": "Sold out",
+      "description": "Stand-up from the touring comic, also at 9:15.",
+      "url": "https://www.ticketmaster.com/emily-catalano-sold-out-san-francisco-california-12-18-2026/event/1C0064E6CF681DD4"
+    },
+    {
+      "title": "Encuentro del Canto Popular",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "The Chapel, 777 Valencia St",
+      "neighborhood": "Mission",
+      "tags": [
+        "music"
+      ],
+      "cost": 40,
+      "cost_notes": "$40–45, all ages",
+      "description": "Acción Latina's 45th annual Latin music night with Mireya Ramos, La Misa Negra, and Audiopharmacy.",
+      "url": "https://wl.seetickets.us/event/45th-annual-encuentro-del-canto-popular-ft-mireya-ramos/711950"
+    },
+    {
+      "title": "Golden Gate Comedy Night",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "The Function, 1414 Market St",
+      "neighborhood": "Civic Center",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP, 21+",
+      "description": "A weekly stand-up showcase.",
+      "url": "https://sf.funcheap.com/golden-gate-comedy-night-sfs-most-intimate-comedy-club-37/"
+    },
+    {
+      "title": "Rachel Feinstein",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Cobb's Comedy Club, 915 Columbus Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "comedy"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "Stand-up from the touring comic.",
+      "url": "https://www.ticketmaster.com/rachel-feinstein-san-francisco-california-12-18-2026/event/1C006519186C6308"
+    },
+    {
+      "title": "Rush Hour Comedy Night",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "The Function, 1414 Market St",
+      "neighborhood": "Civic Center",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP",
+      "description": "Stand-up from Black and Asian comics.",
+      "url": "https://sf.funcheap.com/rush-hour-comedy-night-w-sfs-best-black-asian-comedians-the-function-140/"
+    },
+    {
+      "title": "Salsa Fridays at Cigar Bar",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Cigar Bar & Grill, 850 Montgomery St",
+      "neighborhood": "North Beach",
+      "tags": [
+        "dance",
+        "music"
+      ],
+      "cost": 10,
+      "cost_notes": "$10 cover after 9pm, lesson extra, 21+",
+      "description": "Happy hour and a salsa lesson, then a live salsa band from 9:30.",
+      "url": "https://www.salsavida.com/event/sf-bay-area/san-francisco/salsa-fridays-at-cigar-bar/"
+    },
+    {
+      "title": "The Living Room Show: holiday special",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "venue": "Decentered Arts, 1175 Folsom St, Suite 2A",
+      "neighborhood": "SoMa",
+      "tags": [
+        "comedy",
+        "meet"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "A monthly variety show, with Irish dancers this time.",
+      "url": "https://sf.funcheap.com/living-room-show-holiday-special-irish-dancers-sf/"
+    },
+    {
+      "title": "Elf in concert with the SF Symphony",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "venue": "Davies Symphony Hall, 201 Van Ness Ave",
+      "neighborhood": "Civic Center",
+      "tags": [
+        "music",
+        "film"
+      ],
+      "cost": 49.5,
+      "cost_notes": "From $49.50",
+      "description": "The film on screen with the orchestra playing the score live. Also Dec 19–20.",
+      "url": "https://sf.funcheap.com/elf-live-in-concert-with-sf-symphony-dec-18-20/"
+    },
+    {
+      "title": "Scott Foster Quartet",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "venue": "Bird & Beckett, 653 Cheney St",
+      "neighborhood": "Glen Park",
+      "tags": [
+        "music"
+      ],
+      "cost": 20,
+      "cost_notes": "$20",
+      "description": "Jazz in a Glen Park bookstore.",
+      "url": "https://offbeatsf.com/event/scott-foster-quartet/2026-12-18/"
+    },
+    {
+      "title": "Soulful Joy",
+      "date": "2026-12-18",
+      "time": "19:30",
+      "venue": "Grace Cathedral, 1100 California St",
+      "neighborhood": "Nob Hill",
+      "tags": [
+        "music",
+        "awe"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "A holiday gospel and soul concert in the cathedral.",
+      "url": "https://gracecathedral.org/calendar-events/soulful-joy-2/"
+    },
+    {
+      "title": "Dance Fridays at Space 550",
+      "date": "2026-12-18",
+      "time": "19:45",
+      "venue": "Space 550, 550 Barneveld Ave",
+      "neighborhood": "Bayview",
+      "tags": [
+        "dance"
+      ],
+      "cost": 20,
+      "cost_notes": "$15–20 advance, $25 door, 21+",
+      "description": "Beginner salsa and bachata lessons at 8, then a big social until 1:30am.",
+      "url": "https://www.salsavida.com/event/sf-bay-area/san-francisco/dance-fridays-at-space-550/"
+    },
+    {
+      "title": "Andean and Latin World Music Night",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Peña Pachamama, 1630 Powell St",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 20,
+      "cost_notes": "$20",
+      "description": "Andean and Latin music with charango, panpipes, violin, and dancers.",
+      "url": "https://offbeatsf.com/event/andean-and-latin-world-music-night/2026-12-18/"
+    },
+    {
+      "title": "Bachata Lab",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Smuin Center for Dance, 1830 17th St",
+      "neighborhood": "Potrero Hill",
+      "tags": [
+        "dance"
+      ],
+      "cost": 20,
+      "cost_notes": "$20 class + social ($25 at door), $15 social only",
+      "description": "A group warm-up at 8, beginner to advanced bachata classes at 8:30, then social dancing until 1am.",
+      "url": "https://www.bachatalab.org/"
+    },
+    {
+      "title": "Death Angel Xmas show",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "The Fillmore, 1805 Geary Blvd",
+      "neighborhood": "Western Addition",
+      "tags": [
+        "music"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "The Bay Area thrash band's annual holiday show.",
+      "url": "https://www.ticketmaster.com/death-angel-another-11th-annual-death-san-francisco-california-12-18-2026/event/1C00651CBAE1F3E6"
+    },
+    {
+      "title": "Gaucho Jazz",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Comstock Saloon, 155 Columbus Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Early jazz and Gypsy jazz.",
+      "url": "https://offbeatsf.com/event/gaucho-jazz/2026-12-18/"
+    },
+    {
+      "title": "Rotating bands at The Lion's Den",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Lion's Den, 57 Wentworth Pl",
+      "neighborhood": "Chinatown",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Rotating bands in a Chinatown bar.",
+      "url": "https://offbeatsf.com/event/rotating-bands-at-the-lions-den/2026-12-18/"
+    },
+    {
+      "title": "The Confessional (improv)",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Endgames Improv, ETC Prime, 2965 Mission St",
+      "neighborhood": "Mission",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 11.94,
+      "cost_notes": "$11.94 with code FUNCHEAP",
+      "description": "Improv built from audience confessions.",
+      "url": "https://sf.funcheap.com/5-off-the-confessional-sfs-wild-sins-secrets-improv-comedy-show-205/"
+    },
+    {
+      "title": "The Mother Hips holiday show",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Great American Music Hall, 859 O'Farrell St",
+      "neighborhood": "Tenderloin",
+      "tags": [
+        "music"
+      ],
+      "cost": 34,
+      "cost_notes": "$34–37",
+      "description": "The Bay Area rock band's annual holiday run, with The New Suburbans.",
+      "url": "https://wl.seetickets.us/event/the-mother-hips-annual-holiday-show/704853"
+    },
+    {
+      "title": "The Stoner Comedy Jam",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Moe Greens, 1276 Market St",
+      "neighborhood": "Civic Center",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP, one-item minimum",
+      "description": "Stand-up in a cannabis lounge.",
+      "url": "https://sf.funcheap.com/the-stoner-comedy-jam-friday-nights-sf-195/"
+    },
+    {
+      "title": "Venna",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "venue": "Castro Theatre, 429 Castro St",
+      "neighborhood": "Castro",
+      "tags": [
+        "music"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing",
+      "description": "The jazz-leaning producer and saxophonist, with Khal!l.",
+      "url": "https://thecastro.com/events/venna-261218"
+    },
+    {
+      "title": "Radio Veloso",
+      "date": "2026-12-18",
+      "time": "20:30",
+      "venue": "The Royale, 800 Post St",
+      "neighborhood": "Lower Nob Hill",
+      "tags": [
+        "music"
+      ],
+      "cost": 0,
+      "cost_notes": "Free",
+      "description": "Live music at a Lower Nob Hill bar.",
+      "url": "https://offbeatsf.com/event/radio-veloso/2026-12-18/"
+    },
+    {
+      "title": "Jingle Balls Out Ball",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "venue": "The Stud, 1123 Folsom St",
+      "neighborhood": "SoMa",
+      "tags": [
+        "theatre",
+        "dance"
+      ],
+      "cost": 20,
+      "cost_notes": "$20 advance, $25 door, 21+",
+      "description": "A holiday drag party and fundraiser.",
+      "url": "https://sf.funcheap.com/jingle-balls-ball-holiday-drag-party-fundraiser-stud/"
+    },
+    {
+      "title": "Milk & Bone",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "venue": "Rickshaw Stop, 155 Fell St",
+      "neighborhood": "Hayes Valley",
+      "tags": [
+        "music"
+      ],
+      "cost": 20,
+      "cost_notes": "$20, all ages",
+      "description": "Montreal synth-pop duo, with Chloe Saavedra and PRXZM.",
+      "url": "https://wl.seetickets.us/event/milk-and-bone/703435"
+    },
+    {
+      "title": "Petey USA",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "venue": "The Independent, 628 Divisadero St",
+      "neighborhood": "NoPa",
+      "tags": [
+        "music"
+      ],
+      "cost": null,
+      "cost_notes": "Sold out",
+      "description": "Indie rock, with Linus Hablot.",
+      "url": "https://www.theindependentsf.com/tm-event/petey-usa/"
+    },
+    {
+      "title": "SABO x 20 Years of Sol Selectas",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "venue": "Public Works, 161 Erie St",
+      "neighborhood": "Mission",
+      "tags": [
+        "dance",
+        "music"
+      ],
+      "cost": null,
+      "cost_notes": "Tickets, see listing, 21+",
+      "description": "An open-to-close house set in the round.",
+      "url": "https://www.tixr.com/groups/publicsf/events/sabo-x-20-yrs-of-sol-selectas-360-experience-x-open-2-close-by-set-safra-214563"
+    },
+    {
+      "title": "Two Gallants",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "venue": "Bottom of the Hill, 1233 17th St",
+      "neighborhood": "Potrero Hill",
+      "tags": [
+        "music"
+      ],
+      "cost": 20,
+      "cost_notes": "$20 advance, $25 door, sold out, 21+",
+      "description": "The SF folk-punk duo's hometown show, with The Wind-Ups.",
+      "url": "https://www.bottomofthehill.com/20261218.html"
+    },
+    {
+      "title": "Your F***ed Up Relationship (improv)",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "venue": "Endgames Improv, ETC Prime, 2965 Mission St",
+      "neighborhood": "Mission",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 16.37,
+      "cost_notes": "$16.37 with code FUNCHEAP, no drink minimum",
+      "description": "Improv built from audience relationship stories.",
+      "url": "https://sf.funcheap.com/5-off-your-fucked-up-relationship-live-in-sf-every-friday-saturday-204/"
+    },
+    {
+      "title": "Cobb's secret guest list: Roast Battle Bay Area",
+      "date": "2026-12-18",
+      "time": "21:30",
+      "venue": "Cobb's Comedy Club, 915 Columbus Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 0,
+      "cost_notes": "Free with RSVP, two-drink minimum, 18+",
+      "description": "Local comics roast each other head to head.",
+      "url": "https://sf.funcheap.com/secret-guest-list-cobbs-free-comedy-nights-roast-battle-bay-area-2/"
+    },
+    {
+      "title": "Marshall Law",
+      "date": "2026-12-18",
+      "time": "21:30",
+      "venue": "The Saloon, 1232 Grant Ave",
+      "neighborhood": "North Beach",
+      "tags": [
+        "music"
+      ],
+      "cost": 5,
+      "cost_notes": "$5",
+      "description": "Blues and roots at the oldest bar in the city.",
+      "url": "https://offbeatsf.com/event/marshall-law-7/2026-12-18/"
+    },
+    {
+      "title": "The Ritual (improv)",
+      "date": "2026-12-18",
+      "time": "22:15",
+      "venue": "Endgames Improv, ETC Prime, 2965 Mission St",
+      "neighborhood": "Mission",
+      "tags": [
+        "comedy"
+      ],
+      "cost": 12.16,
+      "cost_notes": "$12.16 with code FUNCHEAP",
+      "description": "Late-night improv.",
+      "url": "https://sf.funcheap.com/5-off-the-ritual-comedy-show-in-the-mission-sf-89/"
     },
     {
       "title": "Bay Area Women's Classic",
